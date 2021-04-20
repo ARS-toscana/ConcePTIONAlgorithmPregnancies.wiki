@@ -1,0 +1,10 @@
+Welcome to the ConcePTIONAlgorithmPregnancies wiki!
+
+
+## Table of contents
+1. Introduction
+2. Data model of the datasets
+3. Structure of the script
+4. Actions in each step
+5. Parameters
+6. How to run this script
