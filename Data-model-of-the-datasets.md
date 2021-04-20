@@ -55,6 +55,17 @@ This page described the data models of such datasets. Datasets are divided into 
 
 ### D3_excluded_pregnancies
 
+**Unit of observation**: pregnancies that were extracted but had to be discarded due to inconsistent information.
+
+|     Variable   name              |     Description                                                      |     Type             |     Vocabulary                         |     Notes                                                |
+|----------------------------------|----------------------------------------------------------------------|----------------------|----------------------------------------|----------------------------------------------------------|
+|     pregnancy_id                 |     unique identifier of a pregnancy                                 |     string           |     -                                  |     unit of observation.     created with this table.    |
+|     person_id                    |                                                                      |     as in the CDM    |     as in the CDM, possibly missing    |     there may be multiple records per person             |
+|     age_at_start_of_pregnancy    |                                                                      |                      |                                        |                                                          |
+|     reason_for_exclusion         |     classification of why this record of   pregnancy was excluded    |                      |     to   be defined                    |                                                          |
+|     survey_id                    |     survey identifier of the end of   pregnancy, if any              |                      |                                        |                                                          |
+|     visit_occurrence_id          |     visit occurrence of the end of pregnancy,   if any               |                      |                                        |                                                          |
+
 <br>
 <br>
 <br>
@@ -64,3 +75,10 @@ This page described the data models of such datasets. Datasets are divided into 
 <br>
 
 ### D3_children_from_completed_pregnancies
+
+**Unit of observation**: children born from a pregnancy which was completed during the period of time included in the datasource instance.
+
+|     Variable   name    |     Description                         |     Type             |     Vocabulary        |     Notes                                                                                                                                                    |
+|------------------------|-----------------------------------------|----------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|     person_id          |     personal identifier of the child    |     as in the CDM    |     as in the CDM.    |     unit of observation                                                                                                                                      |
+|     pregnancy_id       |     unique identifier of a pregnancy    |     string           |     -                 |     This is the key linking this dataset and   the dataset D3_completed_pregnancies.     There may be multiple records per   pregnancy (for twins).          |
