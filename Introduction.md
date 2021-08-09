@@ -1,0 +1,1 @@
+This script executes the Statistical Analysis Plan of the ConcePTION pregnancy Statistical Analysis Plan available at [this link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit)
