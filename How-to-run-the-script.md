@@ -1,6 +1,6 @@
-**Task**: run the pregnancy script
-**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
-Start date: 3 November 2021
+<br>**Task**: run the pregnancy script
+<br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
+<br>Start date: 3 November 2021
 
 This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm
 https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true
