@@ -1,45 +1,5 @@
- 
-
-
-WP7: Information and data governance, ethics, technology, data catalogue and quality support
-
-
-
-
-
-Task 7.7: Instructions to run the pregnancy algorithm
-
-
-
-Version 2.0
-
-
-
-
-
-
-
-
-
-
- 
-Document history
-	Version	Date	Edits
-Rosa Gini (RG), Giorgio Limoncella (GL), Claudia Bartolini (CB) [ARS]	0.1	4 August 2021	First draft
-RG, GL	1.0	9 August 2021	
-CB	2.0	29 October 2021	Updated draft
-
-
-
-
-
-
-
-
-
-
-Task: run the pregnancy script
-Requestor: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
+**Task**: run the pregnancy script
+**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
 Start date: 3 November 2021
 
 This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm
