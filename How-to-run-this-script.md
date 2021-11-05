@@ -2,89 +2,141 @@
 <br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
 <br>Start date: 3 November 2021
 
-This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm
-https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true
-up to the validation task.
-
+This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true)) up to the validation task.
+<br>
  
-To execute it, please follow the next steps (a-i):
-a)	Download the script and put it in right folder
-1)	Make sure you have the instance of data you want the script to run on inside the folder structure as follow:  “ ..\ConcePTIONAlgorithmPregnancies\CDMInstances\”
-2)	Download the pregnancy script from the GitHub page 
-a.	https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/tree/version_2.0
-3)	Unzip the file ConcePTIONAlgorithmPregnancies-version_2.0.zip and put the extracted folder named ConcePTIONAlgorithmPregnancies-version_2.0 inside the folder structure as follow: “ ..\ConcePTIONAlgorithmPregnancies\StudyScript\ ConcePTIONAlgorithmPregnancies-version_2.0\”
-4)	Before proceeding further, please make sure that the folder structure is as follows:
-                                      
+
+To execute it, please follow the next steps (a-f):
+
+<br>
+a)	Download the pregnancy script from the GitHub page 
+
+<br><br>
+
+b)	Unzip the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
+
+<br><br>
+
+
+c)	Take note of the name of your data source, EXACTLY (case sensitive) as what is stored in the field ‘data_source_name’ of your table CDM_SOURCE.csv; in the next steps you will replace the string ‘TO_ADD’ precisely with this string
+
+<br><br>
+
+
+d)	Open 01_parameters_program.R, in p_parameters folder and 
+1)	To set the directory where your CDM instance is stored, set in line 9 the parameter dirinput
  
 
-b)	Set the specific DAP parameters in 01_parameters_program.R
-1)	If the folders are well structured, proceed opening in Rstudio the files to_run.R and 01_parameters_program.R in p_parameters folder.
-2)	Go first to the to_run.R, select until row 14 and Run
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction1.PNG) 
+
+
+2)	Go to line 143: the parameter ‘gap_allowed_thisdatasource’ states that you want to consider consecutive observation periods as continuous even if they have a gap; as a default, this number is 1; if you want to allow a longer number of days, replace “TO_ADD” with name of your data source and set the parameter to your preferred number of days
+3)	Go to line 147 and if your data source has prescriptions instead of dispensations, in the parameter datasources_prescriptions replace “TO_ADD” with the name of your data source 
+
+<br><br>
+
+
+e)	To set the parameters that specify where pregnancies can be identified in your data source, open the file p_parameter_pregnancies/00_parameters_pregnancy.R. 
  
-3)	Now switch to 01_parameters_program.R. 
-4)	In this step is required your input to assess your DAP specific parameters. You can skip the first sections and go to the section of CDM PARAMETERS SPECIFIC. Select ALL the lines until 129 and press Run.
- 
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction2.PNG) 
 
-5)	Make sure that the name you add afterwards is EXACTLY THE SAME (key sensitive) as what is displayed on the console 
-6)	Go to line 143 and if you want to allow a gap of maximum XX days in your observation period proceed as follow:
-•	replace “TO_ADD” with name of your DAP (displayed in the console at previous step)
-•	change 121 with number of maximum gap allowed to create different spells in observation period
-Otherwise, leave as it is and you will use 1 day as max gap between spells
-7)	Go to line 148 and add your DAP replacing “TO_ADD” if your datasource has prescriptions instead of dispensations
-8)	Go to line 153 and replace your DAP to “TO_ADD” if your datasource use itemsets stream from MEDICAL_OBSERVATIONS
-9)	Go to line 158 and replace your DAP to “TO_ADD” if your datasource HAS birth registry prompts stream 
-10)	Go to line 163 and replace your DAP to “TO_ADD” if your datasource use prompts stream from VISIT_OCCURENCE
-11)	Go to line 168 and replace your DAP to “TO_ADD” if your datasource HAS NOT procedures codes
-12)	Go to line 173 and replace your DAP to “TO_ADD” if you DON’T want to change/update the information inside birth registry records  
-Once you have set all the parameters, save the file and please proceed to the next steps.
+i.	Go to line 4 and if your data source has the EUROCAT table, in the parameter datasources_EUROCAT replace “TO_ADD” with the name of your data source
 
-c)	Set the specific DAP parameters in 03_concept_sets.R
-1)	If you HAS procedures codes in PROCEDURES tables and you‘ve added you DAP in row 163 of 01_parameters_program, you can:
-•	add your DAP to a conceptset already present (fetal_nuchal_translucency, amniocentesis, Chorionic_Villus_Sampling, others), replacing you DAP name to “TO_ADD”, your coding system to “TO_ADD_coding_system”;
-•	If you want to add a NEW conceptset with procedure code, please add:
-i.	the name in the list at row 261, 
-ii.	its coding system at row 262, 
-iii.	and copy a row as 288, replacing the name and coding system of concept sets.
- 
-Once you have set all the parameters, save the file and please proceed to the next steps.
+ii.	Go to line 8 and if in your data source records of MEDICAL_OBSERVATIONS can be used to detect pregnacies (the itemsets stream), in the parameter datasource_with_itemsets_stream_from_medical_obs replace “TO_ADD” with the name of your data source (you will then specify this further in point g) below); 
 
-d)	Set the specific DAP parameters in 04_prompts.R (meaning_of_survey, meaning_of_visit)
-1)	If you have prompts from birth registry records and you‘ve added you DAP in row 158 of 01_parameters_program, replace you DAP name to “TO_ADD” and add yours meaning_of_survey for 
-•	livebirth_or_stillbirth,
-•	ongoing_pregnancy,
-•	spontaneous_abortion, 
-•	induced_termination and 
-•	others
+iii.	Go to line 12 and if in your data source records of SURVEY_ID can be used to detect pregnacies (as part of the prompt stream), in the parameter datasource_with_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
 
-into the list() command, to select correctly your birth registry records in SURVEY_ID tables
- 
+iv.	Go to line 16 and if in your data source records of VISIT_OCCURENCE can be used to detect pregnancies (as part of the prompt stream), in the parameter datasource_with_visit_occurrence_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
 
-2)	If you have prompts from VISIT_OCCURRENCE tables and you‘ve added you DAP in row 163 of 01_parameters_program, replace you DAP name to “TO_ADD” and add yours meaning_of_visit into the list() command at row 34
- 
-Once you have set all the parameters, save the file and please proceed to the next steps.
-
-e)	Set the specific DAP parameters in 05_subpopulations_restricting_meanings.R 
-f)	Set the specific DAP parameters in 06_algorithms.R 
-g)	Set the specific DAP parameters in 07_itemsets.R ("DATESTARTPREGNANCY", "GESTAGE_FROM_DAPS_CRITERIA_DAYS", "GESTAGE_FROM_DAPS_CRITERIA_WEEKS",  "GESTAGE_FROM_USOUNDS_DAYS", "GESTAGE_FROM_USOUNDS_WEEKS", "GESTAGE_FROM_LMP_WEEKS", "GESTAGE_FROM_LMP_DAYS", "DATEENDPREGNANCY", "END_LIVEBIRTH", "END_STILLBIRTH", "END_TERMINATION", "END_ABORTION", "TYPE" and "LastMestrualPeriod", "GestationalAge")
-1)	If you have birth registry, you want to retrieve information from SURVEY_OBSERVATIONS tables and you‘ve added you DAP in row 158 of 01_parameters_program, to have to add the couple (TABLE, COLUMN) for each itemset 
-2)	Replace your DAP name to “TO_ADD”  and add into list(list(TABLE, COLUMN)) yours couple of table of SURVEY_OBSERVATIONS and column in which information is contained
-3)	IMPORTANT: If you need to add two couple, you have to add two lists (i.e. row 84)
-4)	Repeat this for all the itemsets. EVEN IF YOU HAVEN’T A COUPLE FOR ALL ITEMSETS, IT’S REQUIRED YOU ADD AN EMPTY LIST (i.e. row 68) 
-
-5)	If you have itemsets from MEDICAL_OBSERVATIONS and you‘ve added you DAP in row 153 of 01_parameters_program, to have to add the couple (TABLE, COLUMN) for each itemsets from MEDICAL_OBSERVATIONS (same rules ad above)
-6)	Replace your DAP name to “TO_ADD”  and add into list(list(TABLE, COLUMN)) yours couple of table of MEDICAL_OBSERVATIONS and column in which information is contained (i.e. row 153)
-7)	IMPORTANT: If you need to add two couple, you have to add two lists (as above)
-8)	Repeat this for all the itemsets. EVEN IF YOU HAVEN’T A COUPLE FOR ALL ITEMSETS, IT’S REQUIRED YOU ADD AN EMPTY LIST (as above)  
-
-9)	If you want to add a NEW itemsets, please add:
-•	the name in the list at row 143, 
-•	copy a row as 153, replacing the name of the itemsets and the name of your DAP
-•	add list of codes as above in list() command
+v.	Go to line 20 and if in your data source records of PROCEDURES can be used to detect pregnancies (as part of the conceptset stream), in the parameter datasource_with_procedures replace “TO_ADD” with the name of your data source (you will then specify this further in point h) below)
 
 Once you have set all the parameters, save the file and please proceed to the next steps.
 
-h)	Once you’ve saved all the parameters files changed, please go back to to_run.R and run all the pregnancy script (Select all + Run)
-i)	If there are any errors, please screenshot from the first error displayed and send it to us (claudia.bartolini@ars.toscana.it and giorgio.limoncella@ars.toscana.it 
+<br><br>
+
+
+f)	To set the prompts specific for your data source, go to the 01_prompts subfolder in p_parameters_pregnancy 
+
+* If you’ve added your data source name in the parameter datasource_with_prompt in 00_parameters_pregnancy, you can proceed defining the values of the variable survey_meaning that must be used to retrieve your records from SURVEY_ID:
+1)	Open your specific script in the subfolder (i.e. for ARS is 01_prompts_ARS.R)
+2)	Complete the information in the first 6 lines, as in the image below  
+
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction3.PNG) 
+
+for each of the prompts ‘livebirth_or_stillbirth’, ‘ongoing_pregnancy’, ‘spontaneous_abortion’, insuced_termination’, ‘other’:
+1.	Make sure your data source name is correct inside [[“ ”]]
+2.	Include the values of survey_meaning in the list(); for many data sources, they are pre-filled, please check that they are correct. 
+NB. If you have more than one meaning, make sure to list them between commas (e.g., list(“birth_registry_mother”,” birth_registry”) )
+
+* If you’ve added your data source name in the parameter datasource_with_visit_occurrence_prompt  in 00_parameters_pregnancy, you can proceed defining the values of the variable meaning_of_visit that must be used to retrieve your records from VISIT_OCCURRENCE:
+1)	Check the list of values for meaning_of_visit already included in line 22
+ 
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction4.PNG) 
+
+2)	Make sure datasource name is correct inside [[“ ”]]
+3)	Check if the meanings of visit are correct in the list(). 
+4)	If you have more than one meaning, make sure to list them between commas (as above)
+Once you have set all the parameters, save the file and please proceed to the next steps.
+
+<br><br>
+
+
+g)	To set the itemsets specific for your data source, go to the 02_itemsets subfolder in p_parameters_pregnancy. In this step, we retrieve information from SURVEY_OBSERVATIONS. For this, we use pairs (table, column) that correspond to categorical variables associated with each itemset (e.g., in the data source ARS, the pair (“CAP1”,”SETTAMEN_ARSNEW”) corresponds to a categorical variable associated with the itemset ‘GESTAGE_FROM_LMP_WEEKS’). Proceed as follow:
+1)	Open the parameter script of your data source (i.e. for ARS is 02_itemsets_ARS.R)
+2)	Complete information in the first 6 lines, as in the image below  
+
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction5.PNG) 
+
+3)	for each of the following itemsets (as defined in the SAP): “DATESTARTPREGNANCY", "GESTAGE_FROM_DAPS_CRITERIA_DAYS", "GESTAGE_FROM_DAPS_CRITERIA_WEEKS", "GESTAGE_FROM_USOUNDS_DAYS", "GESTAGE_FROM_USOUNDS_WEEKS", "GESTAGE_FROM_LMP_WEEKS", "GESTAGE_FROM_LMP_DAYS",  "DATEENDPREGNANCY",  "END_LIVEBIRTH",  "END_STILLBIRTH",  "END_TERMINATION", "END_ABORTION", "TYPE", 
+a.	Make sure data source name is correct inside the last [[“ ”]]
+b.	check if the couple(s) are correct in the list()
+
+NB. If you have more than one couple for the same itemset, added as another list inside list (i.e. list(list("CAP1","SETTAMEN_ARSNEW"), list("ABS","SETTAMEN_ARSNEW"), list("IVG","ETAGEST_ARSNEW")) )
+
+4)	Finally, you have to check with the same rules as above, the dictonary_of_itemset_pregnancy: the modality of the variable TYPE that differentiate the outcome with dictionary 
+(LB: livebirth, SB: stillbirth, SA: spontaneous abortion, T: termination, MD: maternal death, ECT: ectopic pregnancy, UNK: unknown)
+ 
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction6.PNG) 
+
+<br><br>
+
+
+h)	To set the conceptsets specific for your data source, go to 03_concept_sets subfolder in p_parameters_pregnancy 
+If you’ve added your data source name in the parameter datasource_with_procedures in 00_parameters_pregnancy, you can proceed as follows:
+1)	Open your specific script in the subfolder (i.e. for ARS is 03_conceptsets_ARS.R)
+2)	Complete the information in the first 6 lines, as in the image below
+ 
+ ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction7.PNG) 
+
+3)	Check if your data source name inside the second [[“ ”]] is correct
+4)	Check if the coding system inside the third [[“ ”]] is correct, that is, it corresponds to the coding system of the code(s)
+5)	Then, check whether the codes list inside the list() command is correct.
+
+
+Once you have set all the parameters, save the file and please proceed to the next steps.
+
+<br><br>
+
+
+i)	Set the specific datasource parameters in 04_algorithms_pregnancy.R ()
+
+In this section some parameters are listed that implement choices that some DAPs have made. In case you want to share such choices, you can add the name of your data sources to the corresponding parameters. If you still don’t want to adhere to the default procedure described in the SAP, but want to make different choices, you need to contact the ARS team, because your choices need to be implemented in the script.
+
+The parameters implementing the current choices are:
+•	if in you data source you want to prevent dates retrieved from prompts from being modified, in the parameter datasource_that_does_not_modify_PROMPT replace “TO_ADD” with the name of your data source 
+
+Once you have set all the parameters, save the file and please proceed to the next steps.
+
+<br><br>
+
+
+j)	Once you’ve saved all the parameters files changed, please open the to_run.R and run all the pregnancy script (Select all + Run)
+
+<br><br>
+
+
+k)	Send to the ARS’ team your updated parameter files.
+
+If there are any errors, please take a screenshot from the first error displayed and send it to the ARS’ team (claudia.bartolini@ars.toscana.it and giorgio.limoncella@ars.toscana.it) 
 
 Once the execution is complete, please read carefully the document “Instructions for validation”
-
