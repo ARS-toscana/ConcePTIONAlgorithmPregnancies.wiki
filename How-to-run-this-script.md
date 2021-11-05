@@ -9,11 +9,11 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 To execute it, please follow the next steps (a-f):
 
 <br>
-&nbsp a)	Download the pregnancy script from the GitHub page 
+&nbsp; a)	Download the pregnancy script from the GitHub page 
 
 <br><br>
 
-&nbsp b)	Unzip the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
+&nbsp; b)	Unzip the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
 
 <br><br>
 
