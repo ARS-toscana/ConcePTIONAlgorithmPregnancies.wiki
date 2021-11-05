@@ -23,7 +23,7 @@ To execute it, please follow the next steps (a-f):
 <br><br>
 
 
-&nbsp;d)	Open 01_parameters_program.R, in p_parameters folder and 
+&nbsp;d)	Open 01_parameters_program.R, in p_parameters folder and <br>
 &nbsp;&nbsp;1)	To set the directory where your CDM instance is stored, set in line 9 the parameter dirinput
  
 
