@@ -34,7 +34,7 @@ datasources_prescriptions <- c("DatasourceName")
 
 * **datasource_with_itemsets_stream_from_medical_obs**: the data sources in this have records of MEDICAL_OBSERVATIONS that can be used to detect pregnacies (itemsets)
 
-* **datasource_with_prompt**: the data sources in this list have records of SURVEY_ID that can be used to detect pregnacies (prompt), 
+* **datasource_with_prompt**: datasource_that_does_not_modify_PROMPT  have records of SURVEY_ID that can be used to detect pregnacies (prompt), 
 
 * **datasource_with_visit_occurrence_prompt**: the data sources in this list have records of VISIT_OCCURENCE that can be used to detect pregnancies (prompt) 
 
@@ -131,4 +131,18 @@ concept_set_codes_pregnancy_datasource[["fetal_nuchal_translucency"]][["Datasour
 concept_set_codes_pregnancy_datasource[["amniocentesis"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
 concept_set_codes_pregnancy_datasource[["Chorionic_Villus_Sampling"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
 concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+```
+
+
+<br>
+
+## 04_algorithm_pregnancy.R
+
+<br>
+
+
+* **datasource_that_does_not_modify_PROMPT **: the data sources in this list want to prevent dates retrieved from prompts from being modified.
+
+```
+datasource_that_does_not_modify_PROMPT <- c("DatasourceName")
 ```
