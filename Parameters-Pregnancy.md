@@ -1,0 +1,120 @@
+## 00_parameters_prregnancy.R
+
+<br>
+
+* **datasources_EUROCAT**: the data sources in this list have the EUROCAT table
+
+* **datasource_with_itemsets_stream_from_medical_obs**: the data sources in this have records of MEDICAL_OBSERVATIONS that can be used to detect pregnacies (itemsets)
+
+* **datasource_with_prompt**: datasource_that_does_not_modify_PROMPT  have records of SURVEY_ID that can be used to detect pregnacies (prompt), 
+
+* **datasource_with_visit_occurrence_prompt**: the data sources in this list have records of VISIT_OCCURENCE that can be used to detect pregnancies (prompt) 
+
+* **datasource_with_procedures**: the data sources in this list have records of PROCEDURES that can be used to detect pregnancies (conceptset)
+
+
+```
+datasources_EUROCAT <- c("DatasourceName") 
+datasource_with_itemsets_stream_from_medical_obs <- c("DatasourceName")
+datasource_with_prompt <- c("DatasourceName")
+datasource_with_visit_occurrence_prompt <- c("DatasourceName")
+datasource_with_procedures <- c("DatasourceName") 
+```
+
+
+<br>
+
+
+
+## 01_prompt.R
+
+<br>
+
+* **meaning_of_survey_pregnancy**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning  must be filled in, in order to retrieve your records from SURVEY_ID.
+
+* **meaning_of_visit_pregnancy**: If your data source name is in the list **datasource_with_visit_occurrence_prompt ** in 00_parameters_pregnancy, the values of the variable meaning_of_visit_pregnancy must be filled in, in order to retrieve your records from VISIT_OCCURRENCE.
+
+```
+meaning_of_survey_pregnancy[["DatasourceName"]][["livebirth_or_stillbirth"]] <- list("survey_meaning_LB")
+meaning_of_survey_pregnancy[["DatasourceName"]][["ongoing_pregnancy"]] <- list("survey_meaning_ongoing")
+meaning_of_survey_pregnancy[["DatasourceName"]][["spontaneous_abortion"]]<-list("survey_meaning_SA")
+meaning_of_survey_pregnancy[["DatasourceName"]][["induced_termination"]]<-list("survey_meaning_T")
+meaning_of_survey_pregnancy[["DatasourceName"]][["other"]]<-list("survey_meaning_other")
+
+meaning_of_visit_pregnancy[["DatasourceName"]]<- list("meaning_of_visit") 
+```
+
+
+
+<br>
+
+## 02_itemsets.R
+
+<br>
+
+* **itemset_AVpair_pregnancy**: pairs (table, column) that correspond to categorical variables associated with each itemset.
+
+* **dictonary_of_itemset_pregnancy**:  modality of the variable TYPE that differentiate the outcome with dictionary.
+
+```
+### START
+itemset_AVpair_pregnancy[["GESTAGE_FROM_DAPS_CRITERIA_WEEKS"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["GESTAGE_FROM_DAPS_CRITERIA_DAYS"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["GESTAGE_FROM_LMP_WEEKS"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["GESTAGE_FROM_LMP_DAYS"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["GESTAGE_FROM_USOUNDS_DAYS"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["GESTAGE_FROM_USOUNDS_WEEKS"]][[files[i]]][["DatasourceName"]]  <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["DATESTARTPREGNANCY"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+
+### END 
+itemset_AVpair_pregnancy[["DATEENDPREGNANCY"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["END_LIVEBIRTH"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["END_STILLBIRTH"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["END_TERMINATION"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemset_AVpair_pregnancy[["END_ABORTION"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+
+
+### TYPE
+itemset_AVpair_pregnancy[["TYPE"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+
+### DICTINARY OF TYPE 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["LB"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SB"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SA"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["T"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["MD"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["ECT"]] <- list(list("Table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["UNK"]] <- list(list("Table","VariableValue")) 
+
+```
+
+<br>
+
+## 03_conceptsets.R
+
+<br>
+
+
+* **concept_set_codes_pregnancy_datasource**: If your data source name is in the list **datasource_with_procedures** in 00_parameters_pregnancy, the values of the variable concept_set_codes_pregnancy_datasource must be checked.
+
+```
+concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+concept_set_codes_pregnancy_datasource[["fetal_nuchal_translucency"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+concept_set_codes_pregnancy_datasource[["amniocentesis"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+concept_set_codes_pregnancy_datasource[["Chorionic_Villus_Sampling"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_system"]] <- c("code_1", ..., "code_n")
+```
+
+
+<br>
+
+## 04_algorithm_pregnancy.R
+
+<br>
+
+
+* **datasource_that_does_not_modify_PROMPT **: the data sources in this list want to prevent dates retrieved from prompts from being modified.
+
+```
+datasource_that_does_not_modify_PROMPT <- c("DatasourceName")
+```
