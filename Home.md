@@ -6,5 +6,7 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
 2. [Data model of the datasets](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/documentation/DataModel.html)
 3. [Structure of the script](https://ars-toscana.github.io/ConcePTIONAlgorithmPregnancies/)
 4. Actions in each step
-5. [Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Parameters)
+5. Parameters: 
+    1. [Program Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Parameters)
+    2. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Parameters-Pregnancy)
 6. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-this-script)
