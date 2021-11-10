@@ -113,7 +113,7 @@ concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_
 <br>
 
 
-* **datasource_that_does_not_modify_PROMPT **: the data sources present in this list want to prevent dates retrieved from prompts from being modified.
+* **datasource_that_does_not_modify_PROMPT**: the data sources present in this list want to prevent dates retrieved from prompts from being modified.
 
 ```
 datasource_that_does_not_modify_PROMPT <- c("DatasourceName")
