@@ -53,7 +53,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
   - Complete the information in the first 6 lines, as in the image below  
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction3.PNG) 
 
-for each of the prompts ‘livebirth_or_stillbirth’, ‘ongoing_pregnancy’, ‘spontaneous_abortion’, insuced_termination’, ‘other’:
+for each of the prompts ‘livebirth_or_stillbirth’, ‘ongoing_pregnancy’, ‘spontaneous_abortion’, induced_termination’, ‘other’:
   - Make sure your data source name is correct inside [[“ ”]]
   - Include the values of survey_meaning in the list(); for many data sources, they are pre-filled, please check that they are correct. 
 
