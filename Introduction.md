@@ -1,5 +1,3 @@
-# ConcePTIONAlgorithmPregnancies
-
 The **statistical analysis plan** for the ConcePTION algorithm pregnancies is available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit#).
 
 ## Background
