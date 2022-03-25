@@ -29,7 +29,7 @@ datasource_with_medical_observations_prompt <- c("DatasourceName")
 
 
 
-## 01_prompt.R
+## 01_prompt_<i>datasourcename</i>.R (in the folder 01_prompt)
 
 <br>
 
@@ -51,13 +51,14 @@ meaning_of_visit_pregnancy[["DatasourceName"]]<- list("meaning_of_visit")
 
 <br>
 
-## 02_itemsets.R
+## 02_itemsets_<i>datasourcename</i>.R (in the folder 02_itemsets)
 
 <br>
 
 * **itemset_AVpair_pregnancy**: pairs (table, column) that correspond to categorical variables associated with each itemset.
-
+* **itemsetMED_AVpair_pregnancy**: pairs (table, column) that correspond to categorical variables associated with each itemset from MEDICAL_OBSERVATION.
 * **dictonary_of_itemset_pregnancy**:  modality of the variable TYPE that differentiate the outcome with dictionary.
+* **dictonary_of_itemset_PregnancyTest**:  dictionary of the variable PregnancyTest that corresponds to positive test result.
 
 ```
 ### START
@@ -89,11 +90,25 @@ dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["MD"]] <- list(lis
 dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["ECT"]] <- list(list("Table","VariableValue")) 
 dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["UNK"]] <- list(list("Table","VariableValue")) 
 
+
+##### FROM MEDICAL_OBSERVATION
+itemsetMED_AVpair_pregnancy[["LastMestrualPeriod"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemsetMED_AVpair_pregnancy[["GestationalAge"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+itemsetMED_AVpair_pregnancy[["PregnancyTest"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
+
+
+
+### DICTIONARY OF PregnancyTest 
+dictonary_of_itemset_PregnancyTest[["PregnancyTest"]][["positive"]]<-list(list("DictionaryOfPositiveResult")) 
+
+days_from_start_PregnancyTest <- 30
+days_to_end_PregnancyTest <- 280
+
 ```
 
 <br>
 
-## 03_conceptsets.R
+## 03_conceptsets_<i>datasourcename</i>.R (in the folder 03_conceptsets)
 
 <br>
 
@@ -118,6 +133,9 @@ concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_
 
 * **datasource_that_does_not_modify_PROMPT**: the data sources present in this list want to prevent dates retrieved from prompts from being modified.
 
+* **meaning_start_not_implying_pregnancy **: meaning that by themselves do not imply the existence of pregnancy
+
 ```
 datasource_that_does_not_modify_PROMPT <- c("DatasourceName")
+meaning_start_not_implying_pregnancy <- c("Meaning_1", ...., "Meaning_n") 
 ```
