@@ -97,7 +97,6 @@ itemsetMED_AVpair_pregnancy[["GestationalAge"]][[files[i]]][["DatasourceName"]] 
 itemsetMED_AVpair_pregnancy[["PregnancyTest"]][[files[i]]][["DatasourceName"]] <- list(list("Table","VariableName")) 
 
 
-
 ### DICTIONARY OF PregnancyTest 
 dictonary_of_itemset_PregnancyTest[["PregnancyTest"]][["positive"]]<-list(list("DictionaryOfPositiveResult")) 
 
