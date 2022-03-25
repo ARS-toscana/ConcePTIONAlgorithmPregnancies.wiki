@@ -13,7 +13,7 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br><br>
 
-* **a) Unzip** the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
+* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
 
 <br><br>
 
@@ -24,10 +24,10 @@ In the next steps it will be used to set the parameters and it must be **exactly
 
 
 * **d) Open 01_parameters_program.R** in p_parameters folder and <br>
-  - 1)	To set the directory where your CDM instance is stored, set in line 9 the parameter dirinput
+  - To set the directory where your CDM instance is stored, set in line 9 the parameter dirinput
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction1.PNG) 
-  - 2)	Go to line 143: the parameter ‘gap_allowed_thisdatasource’ states that you want to consider consecutive observation periods as continuous even if they have a gap; as a default, this number is 1; if you want to allow a longer number of days, replace “TO_ADD” with name of your data source and set the parameter to your preferred number of days
-  - 3)	Go to line 147 and if your data source has prescriptions instead of dispensations, in the parameter datasources_prescriptions replace “TO_ADD” with the name of your data source 
+  - Go to line 143: the parameter ‘gap_allowed_thisdatasource’ states that you want to consider consecutive observation periods as continuous even if they have a gap; as a default, this number is 1; if you want to allow a longer number of days, replace “TO_ADD” with name of your data source and set the parameter to your preferred number of days
+  - Go to line 147 and if your data source has prescriptions instead of dispensations, in the parameter datasources_prescriptions replace “TO_ADD” with the name of your data source 
 
 <br><br>
 
@@ -111,7 +111,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br><br>
 
 
-* **i)** Set the **specific datasource parameters** in 04_algorithms_pregnancy.R. DAPs may request to implement new rules for the reconciliation process.  This section lists the specific parameters required by DAPs:
+* **i) Set the specific datasource parameters** in 04_algorithms_pregnancy.R. DAPs may request to implement new rules for the reconciliation process.  This section lists the specific parameters required by DAPs:
 
   - **datasource_that_does_not_modify_PROMPT**: if TRUE, the information in the green quality record will never be updated in reconciliation
   - **meaning_start_not_implying_pregnancy**: list of significance of start date that does not imply a current pregnancy, but have information about a possible pregnancy  
