@@ -12,6 +12,8 @@
 
 * **datasource_with_procedures**: the data sources present in this list have records of PROCEDURES that can be used to detect pregnancies (conceptset)
 
+* **datasource with medical_observations prompt**: the data sources present in this list have records of MEDICAL_OBSERVATIONS that can be used as PROMPT to detect pregnancies (conceptset)
+
 
 ```
 datasources_EUROCAT <- c("DatasourceName") 
@@ -19,6 +21,7 @@ datasource_with_itemsets_stream_from_medical_obs <- c("DatasourceName")
 datasource_with_prompt <- c("DatasourceName")
 datasource_with_visit_occurrence_prompt <- c("DatasourceName")
 datasource_with_procedures <- c("DatasourceName") 
+datasource_with_medical_observations_prompt <- c("DatasourceName") 
 ```
 
 
