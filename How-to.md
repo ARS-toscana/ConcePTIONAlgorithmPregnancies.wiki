@@ -1,12 +1,8 @@
 <br>**Task**: run the pregnancy script
 <br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
-<br>Start date: 3 November 2021
+<br>**Start date**: 3 November 2021
 
-This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true)) up to the validation task.
-<br>
- 
-
-To execute it, please follow the next steps (a-f):
+This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true)) up to the validation task. To execute it, please follow the next steps (a-f):
 
 <br>
 
@@ -24,55 +20,38 @@ To execute it, please follow the next steps (a-f):
 
 
 * **d) Open 01_parameters_program.R** in p_parameters folder and <br>
-
   - 1)	To set the directory where your CDM instance is stored, set in line 9 the parameter dirinput
- 
-
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction1.PNG) 
-
-
   - 2)	Go to line 143: the parameter ‘gap_allowed_thisdatasource’ states that you want to consider consecutive observation periods as continuous even if they have a gap; as a default, this number is 1; if you want to allow a longer number of days, replace “TO_ADD” with name of your data source and set the parameter to your preferred number of days
-
   - 3)	Go to line 147 and if your data source has prescriptions instead of dispensations, in the parameter datasources_prescriptions replace “TO_ADD” with the name of your data source 
 
 <br><br>
 
 
-&nbsp;e)	To set the parameters that specify where pregnancies can be identified in your data source, open the file p_parameter_pregnancies/00_parameters_pregnancy.R. 
- 
+* **e)** To **set the parameters** that specify where pregnancies can be identified in your data source, open the file p_parameter_pregnancies/00_parameters_pregnancy.R. 
+
+  - Go to line 4 and if your data source has the EUROCAT table, in the parameter datasources_EUROCAT replace “TO_ADD” with the name of your data source
+  - Go to line 8 and if in your data source records of MEDICAL_OBSERVATIONS can be used to detect pregnacies (the itemsets stream), in the parameter datasource_with_itemsets_stream_from_medical_obs replace “TO_ADD” with the name of your data source (you will then specify this further in point g) below); 
+  - Go to line 12 and if in your data source records of SURVEY_ID can be used to detect pregnacies (as part of the prompt stream), in the parameter datasource_with_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
+  - Go to line 16 and if in your data source records of VISIT_OCCURENCE can be used to detect pregnancies (as part of the prompt stream), in the parameter datasource_with_visit_occurrence_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
+  - Go to line 20 and if in your data source records of PROCEDURES can be used to detect pregnancies (as part of the conceptset stream), in the parameter datasource_with_procedures replace “TO_ADD” with the name of your data source (you will then specify this further in point h) below)
+
+
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction2.PNG) 
-
-&nbsp;&nbsp;i.	Go to line 4 and if your data source has the EUROCAT table, in the parameter datasources_EUROCAT replace “TO_ADD” with the name of your data source
-
-&nbsp;&nbsp;ii.	Go to line 8 and if in your data source records of MEDICAL_OBSERVATIONS can be used to detect pregnacies (the itemsets stream), in the parameter datasource_with_itemsets_stream_from_medical_obs replace “TO_ADD” with the name of your data source (you will then specify this further in point g) below); 
-
-
-&nbsp;&nbsp;iii.	Go to line 12 and if in your data source records of SURVEY_ID can be used to detect pregnacies (as part of the prompt stream), in the parameter datasource_with_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
-
-&nbsp;&nbsp;iv.	Go to line 16 and if in your data source records of VISIT_OCCURENCE can be used to detect pregnancies (as part of the prompt stream), in the parameter datasource_with_visit_occurrence_prompt replace “TO_ADD” with the name of your data source (you will then specify this further in point f) below)
-
-&nbsp;&nbsp;v.	Go to line 20 and if in your data source records of PROCEDURES can be used to detect pregnancies (as part of the conceptset stream), in the parameter datasource_with_procedures replace “TO_ADD” with the name of your data source (you will then specify this further in point h) below)
 
 Once you have set all the parameters, save the file and please proceed to the next steps.
 
 <br><br>
 
 
-&nbsp;f)	To set the prompts specific for your data source, go to the 01_prompts subfolder in p_parameters_pregnancy 
-
-&nbsp;* If you’ve added your data source name in the parameter datasource_with_prompt in 00_parameters_pregnancy, you can proceed defining the values of the variable survey_meaning that must be used to retrieve your records from SURVEY_ID:
-
-&nbsp;&nbsp;&nbsp;1)	Open your specific script in the subfolder (i.e. for ARS is 01_prompts_ARS.R)
-
-&nbsp;&nbsp;&nbsp;2)	Complete the information in the first 6 lines, as in the image below  
-
+* **f)** To **set the prompts** specific for your data source, go to the 01_prompts subfolder in p_parameters_pregnancy (If you’ve added your data source name in the parameter datasource_with_prompt in 00_parameters_pregnancy, you can proceed defining the values of the variable survey_meaning that must be used to retrieve your records from SURVEY_ID):
+  - Open your specific script in the subfolder (i.e. for ARS is 01_prompts_ARS.R)
+  - Complete the information in the first 6 lines, as in the image below  
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction3.PNG) 
 
 for each of the prompts ‘livebirth_or_stillbirth’, ‘ongoing_pregnancy’, ‘spontaneous_abortion’, insuced_termination’, ‘other’:
-
-&nbsp;&nbsp;&nbsp;3)	Make sure your data source name is correct inside [[“ ”]]
-
-&nbsp;&nbsp;&nbsp;4)	Include the values of survey_meaning in the list(); for many data sources, they are pre-filled, please check that they are correct. 
+  - Make sure your data source name is correct inside [[“ ”]]
+  - Include the values of survey_meaning in the list(); for many data sources, they are pre-filled, please check that they are correct. 
 
 NB. If you have more than one meaning, make sure to list them between commas (e.g., list(“birth_registry_mother”,” birth_registry”) )
 
@@ -93,26 +72,21 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br><br>
 
 
-&nbsp;g)	To set the itemsets specific for your data source, go to the 02_itemsets subfolder in p_parameters_pregnancy. In this step, we retrieve information from SURVEY_OBSERVATIONS. For this, we use pairs (table, column) that correspond to categorical variables associated with each itemset (e.g., in the data source ARS, the pair (“CAP1”,”SETTAMEN_ARSNEW”) corresponds to a categorical variable associated with the itemset ‘GESTAGE_FROM_LMP_WEEKS’). Proceed as follow:
+* **g)** To **set the itemsets** specific for your data source, go to the 02_itemsets subfolder in p_parameters_pregnancy. In this step, we retrieve information from SURVEY_OBSERVATIONS. For this, we use pairs (table, column) that correspond to categorical variables associated with each itemset (e.g., in the data source ARS, the pair (“CAP1”,”SETTAMEN_ARSNEW”) corresponds to a categorical variable associated with the itemset ‘GESTAGE_FROM_LMP_WEEKS’). Proceed as follow:
 
-&nbsp;&nbsp;1)	Open the parameter script of your data source (i.e. for ARS is 02_itemsets_ARS.R)
-
-&nbsp;&nbsp;2)	Complete information in the first 6 lines, as in the image below  
-
+  - Open the parameter script of your data source (i.e. for ARS is 02_itemsets_ARS.R)
+  - Complete information in the first 6 lines, as in the image below  
+  - for each of the following itemsets (as defined in the SAP): “DATESTARTPREGNANCY", "GESTAGE_FROM_DAPS_CRITERIA_DAYS", "GESTAGE_FROM_DAPS_CRITERIA_WEEKS", "GESTAGE_FROM_USOUNDS_DAYS", "GESTAGE_FROM_USOUNDS_WEEKS", "GESTAGE_FROM_LMP_WEEKS", "GESTAGE_FROM_LMP_DAYS",  "DATEENDPREGNANCY",  "END_LIVEBIRTH",  "END_STILLBIRTH",  "END_TERMINATION", "END_ABORTION", "TYPE",
+    + Make sure data source name is correct inside the last [[“ ”]]
+    + check if the couple(s) are correct in the list()
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction5.PNG) 
-
-&nbsp;&nbsp;3)	for each of the following itemsets (as defined in the SAP): “DATESTARTPREGNANCY", "GESTAGE_FROM_DAPS_CRITERIA_DAYS", "GESTAGE_FROM_DAPS_CRITERIA_WEEKS", "GESTAGE_FROM_USOUNDS_DAYS", "GESTAGE_FROM_USOUNDS_WEEKS", "GESTAGE_FROM_LMP_WEEKS", "GESTAGE_FROM_LMP_DAYS",  "DATEENDPREGNANCY",  "END_LIVEBIRTH",  "END_STILLBIRTH",  "END_TERMINATION", "END_ABORTION", "TYPE",
- 
-&nbsp;&nbsp;&nbsp;a.	Make sure data source name is correct inside the last [[“ ”]]
-
-&nbsp;&nbsp;&nbsp;b.	check if the couple(s) are correct in the list()
-
-NB. If you have more than one couple for the same itemset, added as another list inside list (i.e. list(list("CAP1","SETTAMEN_ARSNEW"), list("ABS","SETTAMEN_ARSNEW"), list("IVG","ETAGEST_ARSNEW")) )
-
-&nbsp;&nbsp;4)	Finally, you have to check with the same rules as above, the dictonary_of_itemset_pregnancy: the modality of the variable TYPE that differentiate the outcome with dictionary 
+  - Finally, you have to check with the same rules as above, the dictonary_of_itemset_pregnancy: the modality of the variable TYPE that differentiate the outcome with dictionary 
 (LB: livebirth, SB: stillbirth, SA: spontaneous abortion, T: termination, MD: maternal death, ECT: ectopic pregnancy, UNK: unknown)
  
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction6.PNG) 
+
+
+ NB. If you have more than one couple for the same itemset, added as another list inside list (i.e. list(list("CAP1","SETTAMEN_ARSNEW"), list("ABS","SETTAMEN_ARSNEW"), list("IVG","ETAGEST_ARSNEW")) )
 
 <br><br>
 
