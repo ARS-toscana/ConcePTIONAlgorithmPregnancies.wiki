@@ -9,7 +9,7 @@
 
 * **datasources_prescriptions** : the data sources present in this list has prescriptions instead of dispensations
 
-* **HTML_files_creation ** : if TRUE, HTML file describing the intermediate datasets will be created
+* **HTML_files_creation** : if TRUE, HTML file describing the intermediate datasets will be created
 
 
 ``` 
