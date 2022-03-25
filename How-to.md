@@ -2,6 +2,9 @@
 <br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
 <br>**Start date**: 3 November 2021
 
+
+***
+
 This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true)) up to the validation task. To execute it, please follow the next steps (a-f):
 
 <br>
@@ -14,7 +17,8 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br><br>
 
-* **c) Take note of the name** of your data source, EXACTLY (case sensitive) as what is stored in the field ‘data_source_name’ of your table CDM_SOURCE.csv; in the next steps you will replace the string ‘TO_ADD’ precisely with this string
+* **c) Take note of the name** of your data source, you can find it in your **CDM_SOURCE**.csv table.
+In the next steps it will be used to set the parameters and it must be **exactly** the same (case sensitive).
 
 <br><br>
 
@@ -91,20 +95,15 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br><br>
 
 
-&nbsp;h)	To set the conceptsets specific for your data source, go to 03_concept_sets subfolder in p_parameters_pregnancy 
+* **h)** To **set the conceptsets** specific for your data source, go to 03_concept_sets subfolder in p_parameters_pregnancy 
 If you’ve added your data source name in the parameter datasource_with_procedures in 00_parameters_pregnancy, you can proceed as follows:
 
-&nbsp;&nbsp;1)	Open your specific script in the subfolder (i.e. for ARS is 03_conceptsets_ARS.R)
-
-&nbsp;&nbsp;2)	Complete the information in the first 6 lines, as in the image below
- 
+  - Open your specific script in the subfolder (i.e. for ARS is 03_conceptsets_ARS.R)
+  - Complete the information in the first 6 lines, as in the image below
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction7.PNG) 
-
-&nbsp;&nbsp;3)	Check if your data source name inside the second [[“ ”]] is correct
-
-&nbsp;&nbsp;4)	Check if the coding system inside the third [[“ ”]] is correct, that is, it corresponds to the coding system of the code(s)
-
-&nbsp;&nbsp;5)	Then, check whether the codes list inside the list() command is correct.
+  - Check if your data source name inside the second [[“ ”]] is correct
+  - Check if the coding system inside the third [[“ ”]] is correct, that is, it corresponds to the coding system of the code(s)
+  - Then, check whether the codes list inside the list() command is correct.
 
 
 Once you have set all the parameters, save the file and please proceed to the next steps.
@@ -112,24 +111,25 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br><br>
 
 
-&nbsp;i)	Set the specific datasource parameters in 04_algorithms_pregnancy.R ()
+* **i)** Set the **specific datasource parameters** in 04_algorithms_pregnancy.R. DAPs may request to implement new rules for the reconciliation process.  This section lists the specific parameters required by DAPs:
 
-In this section some parameters are listed that implement choices that some DAPs have made. In case you want to share such choices, you can add the name of your data sources to the corresponding parameters. If you still don’t want to adhere to the default procedure described in the SAP, but want to make different choices, you need to contact the ARS team, because your choices need to be implemented in the script.
+  - **datasource_that_does_not_modify_PROMPT**: if TRUE, the information in the green quality record will never be updated in reconciliation
+  - **meaning_start_not_implying_pregnancy**: list of significance of start date that does not imply a current pregnancy, but have information about a possible pregnancy  
+  - meaning selection: it is possible to select meanigs that will not be used to build the pregnancy cohort (contact ARS to implement)
 
-The parameters implementing the current choices are:
-•	if in you data source you want to prevent dates retrieved from prompts from being modified, in the parameter datasource_that_does_not_modify_PROMPT replace “TO_ADD” with the name of your data source 
+To implement new rule you can get in contact with ARS. 
 
 Once you have set all the parameters, save the file and please proceed to the next steps.
 
 <br><br>
 
 
-&nbsp;j)	Once you’ve saved all the parameters files changed, please open the to_run.R and run all the pregnancy script (Select all + Run)
+* **j)** Once you’ve saved all the parameters files changed, please open the to_run.R and **run** all the pregnancy script (Select all + Run)
 
 <br><br>
 
 
-&nbsp;k)	Send to the ARS’ team your updated parameter files.
+* **k) Send** to the ARS’ team your updated parameter files.
 
 If there are any errors, please take a screenshot from the first error displayed and send it to the ARS’ team (claudia.bartolini@ars.toscana.it and giorgio.limoncella@ars.toscana.it) 
 
