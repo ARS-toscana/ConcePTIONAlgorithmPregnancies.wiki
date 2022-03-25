@@ -52,6 +52,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
   - Open your specific script in the subfolder (i.e. for ARS is 01_prompts_ARS.R)
   - Complete the information in the first 6 lines, as in the image below  
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction3.PNG) 
+  - Check/fill the list of values for meaning_of_survey 
 
 NB. If you have more than one meaning, make sure to list them between commas (e.g., list(“birth_registry_mother”,” birth_registry”) )
 
@@ -72,15 +73,11 @@ Once you have set all the parameters, save the file and please proceed to the ne
 
   - Open the parameter script of your data source (i.e. for ARS is 02_itemsets_ARS.R)
   - Complete information in the first 6 lines, as in the image below  
-  - for each of the following itemsets (as defined in the SAP): “DATESTARTPREGNANCY", "GESTAGE_FROM_DAPS_CRITERIA_DAYS", "GESTAGE_FROM_DAPS_CRITERIA_WEEKS", "GESTAGE_FROM_USOUNDS_DAYS", "GESTAGE_FROM_USOUNDS_WEEKS", "GESTAGE_FROM_LMP_WEEKS", "GESTAGE_FROM_LMP_DAYS",  "DATEENDPREGNANCY",  "END_LIVEBIRTH",  "END_STILLBIRTH",  "END_TERMINATION", "END_ABORTION", "TYPE",
-    + Make sure data source name is correct inside the last [[“ ”]]
-    + check if the couple(s) are correct in the list()
+  - for each itemset check if the couple(s) table-value are correct
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction5.PNG) 
-  - Finally, you have to check with the same rules as above, the dictonary_of_itemset_pregnancy: the modality of the variable TYPE that differentiate the outcome with dictionary 
-(LB: livebirth, SB: stillbirth, SA: spontaneous abortion, T: termination, MD: maternal death, ECT: ectopic pregnancy, UNK: unknown)
+  - Finally, you have to check/fill the dictonary_of_itemset_pregnancy
  
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction6.PNG) 
-
 
  NB. If you have more than one couple for the same itemset, added as another list inside list (i.e. list(list("CAP1","SETTAMEN_ARSNEW"), list("ABS","SETTAMEN_ARSNEW"), list("IVG","ETAGEST_ARSNEW")) )
 
@@ -93,30 +90,27 @@ If you’ve added your data source name in the parameter datasource_with_procedu
   - Open your specific script in the subfolder (i.e. for ARS is 03_conceptsets_ARS.R)
   - Complete the information in the first 6 lines, as in the image below
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction7.PNG) 
-  - Check if your data source name inside the second [[“ ”]] is correct
   - Check if the coding system inside the third [[“ ”]] is correct, that is, it corresponds to the coding system of the code(s)
   - Then, check whether the codes list inside the list() command is correct.
 
-
 Once you have set all the parameters, save the file and please proceed to the next steps.
 
 <br>
 
-
-* **j) Set the specific datasource parameters** in 04_algorithms_pregnancy.R. DAPs may request to implement new rules for the reconciliation process.  This section lists the specific parameters required by DAPs:
+* **j) Set others datasource specific parameters** in 04_algorithms_pregnancy.R. This section lists the specific parameters required by DAPs:
 
   - **datasource_that_does_not_modify_PROMPT**: if TRUE, the information in the green quality record will never be updated in reconciliation
   - **meaning_start_not_implying_pregnancy**: list of significance of start date that does not imply a current pregnancy, but have information about a possible pregnancy  
-  - meaning selection: it is possible to select meanigs that will not be used to build the pregnancy cohort (contact ARS to implement)
+  - <i>meaning selection</i>: it is possible to select meanigs that will not be used to build the pregnancy cohort (contact ARS to implement)
 
-To implement new rule you can get in contact with ARS. 
+To implement new rules you can get in contact with ARS. 
 
 Once you have set all the parameters, save the file and please proceed to the next steps.
 
 <br>
 
 
-* **k)** Once you’ve saved all the parameters files changed, please open the to_run.R and **run** all the pregnancy script (Select all + Run)
+* **k)** Once all the files are saved, please open the to_run.R and **run** all the script (Select all + Run)
 
 <br>
 
