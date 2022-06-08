@@ -4,7 +4,7 @@
 
 
 ***
-Before run the script, check the requirements (available at this [link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Requirements)) 
+Before run the script, check the requirements (available [here](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Requirements)) 
 
 This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mM2laGcuVEvQazdKkbqaJcOIXXENqiPS/edit?rtpof=true)) up to the validation task. To execute it, please follow the next steps (a-l):
 
