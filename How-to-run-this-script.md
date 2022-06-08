@@ -9,7 +9,7 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br>
 
-* **a) Download** the pregnancy script from the GitHub page 
+* **a) Download** the pregnancy script from the GitHub page or suing directly [this link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/archive/refs/heads/version_2.0.zip)
 
 <br>
 
