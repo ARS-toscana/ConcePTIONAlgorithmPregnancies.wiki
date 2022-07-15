@@ -1,7 +1,7 @@
 <br>**Task**: run the pregnancy script
 <br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
 <br>**Start date**: 3 November 2021
-
+<br>**Last updated**: 15 July 2022
 
 ***
 Before run the script, check the requirements (available [here](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Requirements)) 
