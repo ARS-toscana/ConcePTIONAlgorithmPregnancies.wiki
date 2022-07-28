@@ -1,0 +1,1 @@
+The instructions to validate the pregnancy algorithm are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#)
