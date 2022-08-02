@@ -11,3 +11,4 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
     2. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Pregnancy-Parameters)
 5. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-this-script)
 6. [Instructions to validate the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm)
+7. [Structure of the Output](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Structure-of-the-Output)
