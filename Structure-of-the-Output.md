@@ -1,4 +1,4 @@
-Once the script has run, many folders are created. The names of these new folders begin with "g_ " and contain all the files created during execution, including the final output, intermediate datasets and a copy of the parameters entry. The next figure shows all the "g_ " folders and the contents of some of them.  
+Once the script has run, many folders are created. The names of these new folders begin with "g_ " and contain all the files created during execution, including the final output, intermediate datasets and a copy of the parameters entry. 
 
 <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_folders.png" width="700">
 
