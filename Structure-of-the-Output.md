@@ -7,9 +7,9 @@ Once the script has run, many folders are created. The names of these new folder
 The g_export folder contains:
 * Program and parameters version
   * to_run.R
-  * Meaning of survey 
-  * Codelist (Conceptsets)
-  * Parameters of Itemsets
+  * Meaning of survey as R object
+  * Codelist (Conceptsets) as R object
+  * Parameters of Itemsets as R object
 
 * Metadata
   * CDM_SOURCE.csv
@@ -18,7 +18,7 @@ The g_export folder contains:
 
 * Descriptive tables (.csv) of the complete Instance 
 
-* Descriptive tables of selected years of Instance 
+* Descriptive tables (.csv) of selected years of Instance 
 
 
 <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_exp_folders.png" width="700">
