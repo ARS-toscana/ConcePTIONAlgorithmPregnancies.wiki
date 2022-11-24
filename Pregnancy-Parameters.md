@@ -38,7 +38,12 @@ datasource_with_related_id_correspondig_to_child <- c("DatasourceName")
 
 <br>
 
-* **meaning_of_survey_pregnancy**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning  must be filled in, in order to retrieve your records from SURVEY_ID.
+* **meaning_of_survey_pregnancy**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning (related to the mother) must be filled in, in order to retrieve your records from SURVEY_ID.
+
+* **meaning_of_survey_pregnancy_child**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning_child (related to the child) must be filled in, in order to retrieve your records from SURVEY_ID.
+
+* **meaning_of_relationship_child**: If your data source name is in the list **datasource_with_prompt_child** in 00_parameters_pregnancy, please insert the values of meaning_of_relationship (used in PERSON_RELATIONSHIP) that asses the mother-child relationship
+
 
 * **meaning_of_visit_pregnancy**: If your data source name is in the list **datasource_with_visit_occurrence_prompt ** in 00_parameters_pregnancy, the values of the variable meaning_of_visit_pregnancy must be filled in, in order to retrieve your records from VISIT_OCCURRENCE.
 
@@ -49,7 +54,16 @@ meaning_of_survey_pregnancy[["DatasourceName"]][["spontaneous_abortion"]]<-list(
 meaning_of_survey_pregnancy[["DatasourceName"]][["induced_termination"]]<-list("survey_meaning_T")
 meaning_of_survey_pregnancy[["DatasourceName"]][["other"]]<-list("survey_meaning_other")
 
+meaning_of_survey_pregnancy_child[["DatasourceName"]][["livebirth_or_stillbirth"]] <- list("survey_meaning_LB_child")
+meaning_of_survey_pregnancy_child[["DatasourceName"]][["ongoing_pregnancy"]] <- list("survey_meaning_ongoing_child")
+meaning_of_survey_pregnancy_child[["DatasourceName"]][["spontaneous_abortion"]]<-list("survey_meaning_SA_child")
+meaning_of_survey_pregnancy_child[["DatasourceName"]][["induced_termination"]]<-list("survey_meaning_T_child")
+meaning_of_survey_pregnancy_child[["DatasourceName"]][["other"]]<-list("survey_meaning_other_child")
+
+meaning_of_relationship_child[["DatasourceName"]] <- list("mother_child_meaning_relationship")
+
 meaning_of_visit_pregnancy[["DatasourceName"]]<- list("meaning_of_visit") 
+
 ```
 
 
