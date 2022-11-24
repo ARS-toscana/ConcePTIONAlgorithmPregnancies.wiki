@@ -124,6 +124,8 @@ days_to_end_PregnancyTest <- 280
 
 ```
 
+**note**: itemsets are duplicated in the case of records related to the child
+
 <br>
 
 ## 03_conceptsets_<i>datasourcename</i>.R (in the folder 03_conceptsets)
