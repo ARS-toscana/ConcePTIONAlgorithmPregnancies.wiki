@@ -12,11 +12,11 @@
 
 * **datasource_with_procedures**: the data sources present in this list have records of PROCEDURES that can be used to detect pregnancies (conceptset)
 
-* **datasource_with_prompt_child*: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child (intead of the mother)
+* **datasource_with_prompt_child**: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child (intead of the mother)
 
-* **datasource_with_related_id_correspondig_to_child*: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child, and in PERSON_RELATIONSHIP the person_id is related to the mother, and the related_id corresponds to the chils
+* **datasource_with_related_id_correspondig_to_child**: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child, and in PERSON_RELATIONSHIP the person_id is related to the mother, and the related_id corresponds to the chils
 
- <- c()
+
 
 ```
 datasources_EUROCAT <- c("DatasourceName") 
