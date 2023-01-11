@@ -1,15 +1,19 @@
-## Download the ConcePTION Pregnancy Algorithm
+## 1. Download the ConcePTION Pregnancy Algorithm
 
-Unless specified differently, download the latest version of the script by clicking the green 'code' button and continuing with 'Download ZIP', then extract all folders on the local machine.
+Download the latest version of the script by clicking the green 'code' button and continuing with 'Download ZIP', then extract all folders on the local machine.
 
-## Input directory
+## 2. Input directory
 Once the script has been downloaded, open the file 'to_run.R' and fill in the line 'dirinput', entering the directory where the instance is located. Remember to use **/**, and that the last character of the directory must be / (example **"/home/INSTANCE/"**)
 
-## Pregnancy parameters
+## 3. Pregnancy parameters
 
 The algorithm automatically searches for pregnancies using a list of standard diagnosis codes for each DAP, in addition it is possible to select other pregnancy related information, by filling in the following parameters. 
 
-## 00_parameters_pregnancy.R
+---
+
+### 3.1 General parameters
+
+In the file **00_parameters_pregnancy.R** located in p_parameter folder, enter the name of the DAP in the lists:
 
 
 * **datasources_EUROCAT**: the data sources present in this list have the EUROCAT table
@@ -42,11 +46,12 @@ datasource_with_related_id_correspondig_to_child <- c("DatasourceName")
 
 <br>
 
+---
 
+### 3.2 Prompts
 
-## 01_prompt_<i>datasourcename</i>.R (in the folder 01_prompt)
+In the folder p_parameters_pregnancy, create a file named 01_prompt_<i>datasourcename</i>.R, coping 01_prompt_TO_ADD.R, and compile the following parameters:
 
-<br>
 
 * **meaning_of_survey_pregnancy**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning (related to the mother) must be filled in, in order to retrieve your records from SURVEY_ID.
 
@@ -77,10 +82,13 @@ meaning_of_visit_pregnancy[["DatasourceName"]]<- list("meaning_of_visit")
 ```
 
 
-
 <br>
 
-## 02_itemsets_<i>datasourcename</i>.R (in the folder 02_itemsets)
+---
+
+### 3.3 Itemsets
+
+In the folder p_parameters_pregnancy, create a file named 02_itemsets_<i>datasourcename</i>.R, coping 02_itemsets_TO_ADD.R, and compile the following parameters:
 
 <br>
 
@@ -138,7 +146,11 @@ days_to_end_PregnancyTest <- 280
 
 <br>
 
-## 03_conceptsets_<i>datasourcename</i>.R (in the folder 03_conceptsets)
+---
+
+### 3.4 Conceptsets
+
+In the folder p_parameters_pregnancy, create a file named 03_conceptsets_<i>datasourcename</i>.R , coping 03_conceptsets_TO_ADD.R, and compile the following parameters:
 
 <br>
 
@@ -156,7 +168,12 @@ concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_
 
 <br>
 
-## 04_algorithm_pregnancy.R
+---
+
+3.5 DAP specific algorithm
+
+In the file **04_algorithm_pregnancy.R** located in p_parameter folder, enter the name of the DAP in the lists:
+
 
 <br>
 
