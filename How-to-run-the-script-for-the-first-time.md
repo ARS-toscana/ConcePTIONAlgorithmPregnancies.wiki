@@ -3,11 +3,11 @@
 Download the latest version of the script by clicking the green 'code' button and continuing with 'Download ZIP', then extract all folders on the local machine.
 
 ## 2. Input directory
-Once the script has been downloaded, open the file 'to_run.R' and fill in the line 'dirinput', entering the directory where the instance is located. Remember to use **/**, and that the last character of the directory must be / (example **"/home/INSTANCE/"**)
+Once the script has been downloaded, open the file 'to_run.R' and fill in the line 'dirinput', entering the directory where the instance is located. Remember to use '**/**', and remember that the last character of the string containing the directory must be '**/**' (example **"/home/MyINSTANCE/"**)
 
 ## 3. Pregnancy parameters
 
-The algorithm automatically searches for pregnancies using a list of standard diagnosis codes for each DAP, in addition it is possible to select other pregnancy related information, by filling in the following parameters. 
+The algorithm automatically searches for pregnancies using a list of standard diagnosis codes (equal for each DAP), in addition it is possible to select other pregnancy related information, by filling in the following parameters. 
 
 ---
 
@@ -43,6 +43,7 @@ datasource_with_prompt_child <- c("DatasourceName")
 datasource_with_related_id_correspondig_to_child <- c("DatasourceName") 
 ```
 
+*Remember that the name of the dap must be exactly the same as that used in the CDM table
 
 <br>
 
@@ -170,7 +171,7 @@ concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_
 
 ---
 
-3.5 DAP specific algorithm
+### 3.5 DAP specific algorithm
 
 In the file **04_algorithm_pregnancy.R** located in p_parameter folder, enter the name of the DAP in the lists:
 
