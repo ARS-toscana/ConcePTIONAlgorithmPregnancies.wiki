@@ -1,1 +1,1 @@
-The instructions to validate the pregnancy algorithm are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#)
+The instructions to verify the pregnancy algorithm on a stratified sample of the output are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#)
