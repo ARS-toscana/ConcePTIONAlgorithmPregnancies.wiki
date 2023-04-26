@@ -27,7 +27,7 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 * **d) Run**: only if the parameters for your datasource have already been filled in, open the file to_run.R and run all scripts (Select All + Run). If any errors appears while running, please open an issue. Once the execution is complete, please proceed with the verification of the output (instruction can be found at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#)).
 
 
-If the parameters for the data source have not already been filled in, follow the instructions below (e-m), or contact giorgio.limoncella@ars.toscana.it. 
+If the parameters for the data source have not already been filled in, follow the instructions below (e-n), or contact giorgio.limoncella@ars.toscana.it. 
 
 <br><br><br>
 
