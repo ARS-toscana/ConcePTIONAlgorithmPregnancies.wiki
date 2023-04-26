@@ -6,11 +6,11 @@
 ***
 Before run the script, check the requirements (available [here](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Requirements)) 
 
-This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mV3UGypF3lF-7ypGS4QIbiHTweEeguRl/edit)) up to the validation task. To execute it, please follow the next steps (a-l):
+This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mV3UGypF3lF-7ypGS4QIbiHTweEeguRl/edit)) up to the validation task. To execute it, please follow the next steps:
 
 <br>
 
-* **a) Download** the pregnancy script from the GitHub page, in the release section [this link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/releases/tag/release_4.0)
+* **a) Download** the pregnancy script from the GitHub page, in the release section available at this [link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/releases/tag/release_4.0)
 
 <br>
 
@@ -18,13 +18,26 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br>
 
+
+* **c) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 23 (the parameter **dirinput**) and save the "to_run.R" file
+![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v2/in_1.png) 
+<br>
+
+
+* **d) Run**: only if the parameters for your datasource have already been filled in, open the file to_run.R and run all scripts (Select All + Run). If any errors appears while running, please open an issue. Once the execution is complete, please proceed with the verification of the output (instruction can be found at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#).
+
+
+If the parameters for the data source have not already been filled in, follow the instructions below (e-m), or contact giorgio.limoncella@ars.toscana.it. 
+
+<br><br><br>
+
+*** 
+
+# Parameters to be filled
+
 * **c) Take note of the name** of your data source, you can find it in your **CDM_SOURCE**.csv table.
 In the next steps it will be used to set the parameters and it must be **exactly** the same (case sensitive).
 
-<br>
-
-* **d) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 23 (the parameter **dirinput**)
-![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v2/in_1.png) 
 <br>
 
 * **d) Open 01_parameters_program.R** in p_parameters folder and <br>
@@ -121,6 +134,6 @@ Once you have set all the parameters, save the file and please proceed to the ne
 
 * **l) Send** to the ARS’ team your updated parameter files.
 
-If there are any errors, please take a screenshot from the first error displayed and send it to the ARS’ team (claudia.bartolini@ars.toscana.it and giorgio.limoncella@ars.toscana.it) 
+If there are any errors, please open an issue. 
 
 Once the execution is complete, please read carefully the document “Instructions for validation”
