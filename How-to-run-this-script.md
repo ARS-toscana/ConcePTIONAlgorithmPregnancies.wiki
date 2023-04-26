@@ -20,6 +20,8 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 
 * **c) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 23 (the parameter **dirinput**) and save the "to_run.R" file
+
+
 ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v2/in_1.png) 
 <br>
 
