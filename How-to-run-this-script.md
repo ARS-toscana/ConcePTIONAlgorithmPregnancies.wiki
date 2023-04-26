@@ -14,7 +14,7 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br>
 
-* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-release_4.0.zip of your hosting computer (the computer where your CDM instance is hosted)
+* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-release_4.0.zip in your hosting computer (the computer where your CDM instance is hosted)
 
 <br>
 
@@ -24,7 +24,7 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 <br>
 
 
-* **d) Run**: only if the parameters for your datasource have already been filled in, open the file to_run.R and run all scripts (Select All + Run). If any errors appears while running, please open an issue. Once the execution is complete, please proceed with the verification of the output (instruction can be found at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#).
+* **d) Run**: only if the parameters for your datasource have already been filled in, open the file to_run.R and run all scripts (Select All + Run). If any errors appears while running, please open an issue. Once the execution is complete, please proceed with the verification of the output (instruction can be found at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#)).
 
 
 If the parameters for the data source have not already been filled in, follow the instructions below (e-m), or contact giorgio.limoncella@ars.toscana.it. 
@@ -35,12 +35,12 @@ If the parameters for the data source have not already been filled in, follow th
 
 # Parameters to be filled
 
-* **c) Take note of the name** of your data source, you can find it in your **CDM_SOURCE**.csv table.
+* **e) Take note of the name** of your data source, you can find it in your **CDM_SOURCE**.csv table.
 In the next steps it will be used to set the parameters and it must be **exactly** the same (case sensitive).
 
 <br>
 
-* **d) Open 01_parameters_program.R** in p_parameters folder and <br>
+* **f) Open 01_parameters_program.R** in p_parameters folder and <br>
   
   - Go to line 148: the parameter ‘gap_allowed_thisdatasource’ states that you want to consider consecutive observation periods as continuous even if they have a gap; as a default, this number is 1; if you want to allow a longer number of days, replace “TO_ADD” with name of your data source and set the parameter to your preferred number of days
   - Go to line 151 and if your data source has prescriptions instead of dispensations, in the parameter datasources_prescriptions replace “TO_ADD” with the name of your data source 
@@ -48,7 +48,7 @@ In the next steps it will be used to set the parameters and it must be **exactly
 <br>
 
 
-* **e)** To **set the parameters** that specify where pregnancies can be identified in your data source, open the file p_parameter_pregnancies/00_parameters_pregnancy.R. 
+* **g)** To **set the parameters** that specify where pregnancies can be identified in your data source, open the file p_parameter_pregnancies/00_parameters_pregnancy.R. 
 
   - Go to line 5 and if your data source has the EUROCAT table, in the parameter datasources_EUROCAT replace “TO_ADD” with the name of your data source
   - Go to line 9 and if in your data source records of MEDICAL_OBSERVATIONS can be used to detect pregnacies (the itemsets stream), in the parameter datasource_with_itemsets_stream_from_medical_obs replace “TO_ADD” with the name of your data source (you will then specify this further in point g) below); 
@@ -64,7 +64,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br>
 
 
-* **f)** If you have PROMPT, **set the prompts** specific parameters. Go to the 01_prompts subfolder in p_parameters_pregnancy and define the values of the variable survey_meaning that must be used to retrieve your records from SURVEY_ID:
+* **h)** If you have PROMPT, **set the prompts** specific parameters. Go to the 01_prompts subfolder in p_parameters_pregnancy and define the values of the variable survey_meaning that must be used to retrieve your records from SURVEY_ID:
 
   - Open your specific script in the subfolder (i.e. for ARS is 01_prompts_ARS.R)
   - Complete the information in the first 6 lines, as in the image below  
@@ -75,7 +75,7 @@ NB. If you have more than one meaning, make sure to list them between commas (e.
 
 <br>
 
-* **g)** If you have VISIT_OCCURRENCE_PROMPT, **set the visit occurrence** specific parameters. Go to the 01_prompts subfolder in p_parameters_pregnancy and define the values of the variable meaning_of_visit that must be used to retrieve your records from VISIT_OCCURRENCE:
+* **i)** If you have VISIT_OCCURRENCE_PROMPT, **set the visit occurrence** specific parameters. Go to the 01_prompts subfolder in p_parameters_pregnancy and define the values of the variable meaning_of_visit that must be used to retrieve your records from VISIT_OCCURRENCE:
   - Check the list of values for meaning_of_visit already included in line 22
  ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction/instruction4.PNG) 
 
@@ -86,7 +86,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br>
 
 
-* **h)** To **set the itemsets** specific for your data source, go to the 02_itemsets subfolder in p_parameters_pregnancy. In this step, we retrieve information from SURVEY_OBSERVATIONS. For this, we use pairs (table, column) that correspond to categorical variables associated with each itemset (e.g., in the data source ARS, the pair (“CAP1”,”SETTAMEN_ARSNEW”) corresponds to a categorical variable associated with the itemset ‘GESTAGE_FROM_LMP_WEEKS’). Proceed as follow:
+* **j)** To **set the itemsets** specific for your data source, go to the 02_itemsets subfolder in p_parameters_pregnancy. In this step, we retrieve information from SURVEY_OBSERVATIONS. For this, we use pairs (table, column) that correspond to categorical variables associated with each itemset (e.g., in the data source ARS, the pair (“CAP1”,”SETTAMEN_ARSNEW”) corresponds to a categorical variable associated with the itemset ‘GESTAGE_FROM_LMP_WEEKS’). Proceed as follow:
 
   - Open the parameter script of your data source (i.e. for ARS is 02_itemsets_ARS.R)
   - Complete information in the first 6 lines, as in the image below  
@@ -101,7 +101,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br>
 
 
-* **i)** To **set the conceptsets** specific for your data source, go to 03_concept_sets subfolder in p_parameters_pregnancy 
+* **k)** To **set the conceptsets** specific for your data source, go to 03_concept_sets subfolder in p_parameters_pregnancy 
 If you’ve added your data source name in the parameter datasource_with_procedures in 00_parameters_pregnancy, you can proceed as follows:
 
   - Open your specific script in the subfolder (i.e. for ARS is 03_conceptsets_ARS.R)
@@ -114,7 +114,7 @@ Once you have set all the parameters, save the file and please proceed to the ne
 
 <br>
 
-* **j) Set others datasource specific parameters** in 04_algorithms_pregnancy.R. This section lists the specific parameters required by DAPs:
+* **l) Set others datasource specific parameters** in 04_algorithms_pregnancy.R. This section lists the specific parameters required by DAPs:
 
   - **datasource_that_does_not_modify_PROMPT**: if TRUE, the information in the green quality record will never be updated in reconciliation
   - **meaning_start_not_implying_pregnancy**: list of significance of start date that does not imply a current pregnancy, but have information about a possible pregnancy  
@@ -127,12 +127,12 @@ Once you have set all the parameters, save the file and please proceed to the ne
 <br>
 
 
-* **k)** Once all the files are saved, please open the to_run.R and **run** all the script (Select all + Run)
+* **m)** Once all the files are saved, please open the to_run.R and **run** all the script (Select all + Run)
 
 <br>
 
 
-* **l) Send** to the ARS’ team your updated parameter files.
+* **n) Send** to the ARS’ team your updated parameter files.
 
 If there are any errors, please open an issue. 
 
