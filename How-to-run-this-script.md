@@ -1,20 +1,20 @@
 <br>**Task**: run the pregnancy script
 <br>**Requestor**: Claudia Bartolini and Giorgio Limoncella (ARS Toscana)
 <br>**Start date**: 3 November 2021
-<br>**Last updated**: 15 July 2022
+<br>**Last updated**: 26 April 2023
 
 ***
 Before run the script, check the requirements (available [here](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Requirements)) 
 
-This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1HzmoAOi9x9CSRZdg5qCwEHTQqMvJSthZ/edit#)) up to the validation task. To execute it, please follow the next steps (a-l):
+This script executes the Statistical Analysis Plan of the ConcePTION pregnancy algorithm (available at this [link](https://docs.google.com/document/d/1mV3UGypF3lF-7ypGS4QIbiHTweEeguRl/edit)) up to the validation task. To execute it, please follow the next steps (a-l):
 
 <br>
 
-* **a) Download** the pregnancy script from the GitHub page or suing directly [this link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/archive/refs/heads/version_2.0.zip)
+* **a) Download** the pregnancy script from the GitHub page, in the release section [this link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/releases/tag/release_4.0)
 
 <br>
 
-* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-version_2.0.zip of your hosting computer (the computer where your CDM instance is hosted)
+* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-release_4.0.zip of your hosting computer (the computer where your CDM instance is hosted)
 
 <br>
 
@@ -23,7 +23,7 @@ In the next steps it will be used to set the parameters and it must be **exactly
 
 <br>
 
-* **d) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 24 (the parameter **dirinput**)
+* **d) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 23 (the parameter **dirinput**)
 ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v2/in_1.png) 
 <br>
 
