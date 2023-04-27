@@ -31,6 +31,8 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 If the parameters for the data source have not already been filled in, follow the instructions below (e-n), or contact giorgio.limoncella@ars.toscana.it. 
 
+In case you encounter problems in running the script, [open an issue on this repository] (https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/issues)
+
 <br><br><br>
 
 *** 
