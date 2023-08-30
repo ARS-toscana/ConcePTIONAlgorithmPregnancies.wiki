@@ -27,4 +27,4 @@ The resulting sets of pregnancies of a same person are then compared with each o
 
 Finally, all records belonging to the same pregnancy will be reconciled. The dataset D3_pregnancy_reconciled will be generated, where the unit of observation is no longer the record but the pregnancy. 
 
- The datamodel of the final output can be found at the following [link](https://docs.google.com/spreadsheets/d/1MIXsyoahWilwsWFELRz0ZOscJCBSha5qySMu9unxObI/edit#gid=0)
+ The datamodel of the final dataset of pregnancies can be found at the following [link](https://docs.google.com/spreadsheets/d/1MIXsyoahWilwsWFELRz0ZOscJCBSha5qySMu9unxObI/edit#gid=0)
