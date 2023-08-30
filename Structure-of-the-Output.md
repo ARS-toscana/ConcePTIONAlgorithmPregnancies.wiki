@@ -32,5 +32,5 @@ The g_export folder contains results that can be shared with the study team, and
 
 # g_export_manuscript
 
-The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019, this is only used by those organizations that participate in the pregnancy manuscript of the ConcePTIOn project.
+The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019, this is only used by those organizations that participate in the pregnancy manuscript of the ConcePTION project.
 
