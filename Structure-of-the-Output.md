@@ -2,6 +2,13 @@ Once the script has run, many folders are created. The names of these new folder
 
 <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_folders.png" width="700">
 
+# g_describe_HTML
+
+The g_describe_HTML folder includes the description of the intermediate datasets and of the final cohort of pregnancies. To browse the results, <b>double-click the file HTML_pregnancy_description.html</b>. The file will be opened in a browser and will provide a decsriptive of D3_pregnancy_final for the DAP and the investigators to understand what it contains.
+
+This describes the number of pregnancies, their type of end, their origin, and more details. 
+
+<img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_desc_folders.png" width="800">
 
 # g_export
 The g_export folder contains results that can be shared with the study team, and namely:
@@ -23,12 +30,7 @@ The g_export folder contains results that can be shared with the study team, and
 
 <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_exp_folders.png" width="700">
 
-The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019
+# g_export_manuscript
 
-# g_describe_HTML
+The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019, this is only used by those organizations that participate in the pregnancy manuscript of the ConcePTIOn project.
 
-The g_describe_HTML folder includes the description of the intermediate datasets and of the final cohort of pregnancies. To browse the results, <b>double-click the file HTML_pregnancy_description.html</b>. The file will be opened in a browser and will provide a decsriptive of D3_pregnancy_final for the DAP and the investigators to understand what it contains.
-
-This describes the number of pregnancies, their type of end, their origin, and more details. 
-
-<img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_desc_folders.png" width="800">
