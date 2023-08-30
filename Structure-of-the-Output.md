@@ -26,6 +26,6 @@ The g_export folder contains results that can be shared with the study team, and
 The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019
 
 # g_describe_HTML
-The g_describe_HTML folder includes the description of the intermediate datasets and the final cohort of pregnancies. Files in the folder provide an initial overview of the number of pregnancies, their type of end and their origin. 
+The g_describe_HTML folder includes the description of the intermediate datasets and of the final cohort of pregnancies. Files in the folder provide an initial overview of the number of pregnancies, their type of end and their origin. 
 
 <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/figures/g_desc_folders.png" width="800">
