@@ -23,7 +23,7 @@ The g_export folder contains results that can be shared with the study team, and
   * INSTANCE.csv
   * METADATA.csv
 
-* Descriptive tables (.csv) generated based on all the pregnancies of the CDM instance 
+* Descriptive tables (.csv) generated based on all the pregnancies of the CDM instance: the description of such tables is available [at this link](https://docs.google.com/spreadsheets/d/1wB_7ASTqEHC_0ZaOTxHqtq6xTgGrM8A4K761wiED8SI/edit#gid=769586640)
 
 * Descriptive tables (.csv) generated based on the pregnancies started in selected years of the CDM instance  
 
@@ -33,4 +33,6 @@ The g_export folder contains results that can be shared with the study team, and
 # g_export_manuscript
 
 The g_export_manuscript folder contains descriptive tables of the pregnancies started in the years 2015-2019, this is only used by those organizations that participate in the pregnancy manuscript of the ConcePTION project.
+
+The description of such tables is similar to the tables described [at this link](https://docs.google.com/spreadsheets/d/1wB_7ASTqEHC_0ZaOTxHqtq6xTgGrM8A4K761wiED8SI/edit#gid=769586640), the only difference being that the time of start of pregnancies is restricted to 2015-2019.
 
