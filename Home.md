@@ -4,7 +4,7 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
 ## Table of contents
 1. [Introduction](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Introduction)
 2. [Data model of the pregnancy list](https://docs.google.com/spreadsheets/d/1MIXsyoahWilwsWFELRz0ZOscJCBSha5qySMu9unxObI/edit#gid=0) 
-3. [Descriptive of the pregnancies and other output](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Structure-of-the-Output)
+3. [Descriptive of the pregnancies and other output](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Descriptive-of-the-pregnancies-and-other-output)
 4. [Codebooks of all intermediate datasets](https://drive.google.com/drive/u/0/folders/1gDZ1WLhwC0mLZ54H1tgwgTVMQMpts8uu) 
 5. [Structure of the script](https://ars-toscana.github.io/ConcePTIONAlgorithmPregnancies/)
 6. [Actions in each step](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Actions-in-each-step)
