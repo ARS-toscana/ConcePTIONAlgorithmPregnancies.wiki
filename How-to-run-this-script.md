@@ -10,16 +10,16 @@ This script executes the Statistical Analysis Plan of the ConcePTION pregnancy a
 
 <br>
 
-* **a) Download** the pregnancy script from the GitHub page, in the release section available at this [link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/releases/tag/release_4.0)
+* **a) Download** the last release from the release section available at this [link](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/releases)
 
 <br>
 
-* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-release_4.0.zip in your hosting computer (the computer where your CDM instance is hosted)
+* **b) Unzip** the file ConcePTIONAlgorithmPregnancies-release_ _RELEASE_.zip in your hosting computer (the computer where your CDM instance is hosted)
 
 <br>
 
 
-* **c) Open to_run.R** and set the directory where your CDM instance is stored, fill in line 23 (the parameter **dirinput**) and save the "to_run.R" file
+* **c) Open to_run.R** and set the directory where your CDM instance is stored (the parameter **dirinput**) and save the "to_run.R" file
 
 
 ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v2/in_1.png) 
