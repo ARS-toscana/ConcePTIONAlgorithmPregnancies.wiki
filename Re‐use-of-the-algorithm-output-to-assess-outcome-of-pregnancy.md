@@ -4,7 +4,7 @@ However, the semantics of the information used to build the cohort can be effect
 
 ## Interpretation of type of end
 
-If the type of end of a pregnancy is stillbirth (SB), spontaneous abortion (SA), elective termination (T) or ectopic-molar (ECT-MOL) this can be considered safely to be the actual end of the pregnancy. If it is 'unfavorable (UNF), it can be assumed that it is one of the previous end. Indeed, such labels are based on specific diagnostic codes or categorical variables assocviated with the pregnant person, that have been recorded consistently throughout that episode of pregnancy.
+If the type of end of a pregnancy is stillbirth (SB), spontaneous abortion (SA), elective termination (T) or ectopic-molar (ECT-MOL) this can be considered safely to be the actual end of the pregnancy. If it is 'unfavorable (UNF), it can be assumed that it is one of the previous end. Indeed, such labels are based on specific diagnostic codes or categorical variables associated with the pregnant person, that have been recorded consistently throughout that episode of pregnancy.
 
 On the contrary, a pregnancy labelled as live birth (LB) may still be a multiple pregnancy where one of the fetuses was still born or experienced a miscarriage or removal: in such cases, inconsistent information is found associated with the pregnancy, and the most favorable outcome is stored in the type of end variable.Until version 5.2, this may also happen when codes indicating 'unspecified birth' (for instance,  'Retained placenta without hemorrhage, delivered') coexist with a still born code. This limitation will be removed in the next versions.
 
