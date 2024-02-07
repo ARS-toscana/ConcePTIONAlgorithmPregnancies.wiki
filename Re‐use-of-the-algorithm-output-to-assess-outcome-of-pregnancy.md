@@ -6,13 +6,13 @@ However, the semantics of the information used to build the cohort can be effect
 
 If the type of end of a pregnancy is stillbirth (SB), spontaneous abortion (SA), elective termination (T) or ectopic-molar (ECT-MOL) this can be considered safely to be the actual end of the pregnancy. If it is unfavorable (UNF), it can be assumed that it is one of the previous end. Indeed, such labels are based on specific diagnostic codes or categorical variables associated with the pregnant person, that have been recorded consistently throughout that episode of pregnancy.
 
-On the contrary, a pregnancy labelled as live birth (LB) may still be a multiple pregnancy where one of the fetuses was still born or experienced a miscarriage or removal: in such cases, inconsistent information is found associated with the pregnancy, and the most favorable outcome is stored in the type of end variable. Until version 5.2, codes indicating 'unspecified birth' (e.g., 'Retained placenta without hemorrhage, delivered') were linked to the LB type of end by default. In cases where they coexisted with a stillborn code, the LB type of end was prioritized. This limitation will be removed in the next versions._
+On the contrary, a pregnancy labelled as live birth (LB) may still be a multiple pregnancy where one of the fetuses was still born or experienced a miscarriage or removal: in such cases, inconsistent information is found associated with the pregnancy, and the most favorable outcome is stored in the type of end variable. Until version 5.2, codes indicating 'unspecified birth' (e.g., 'Retained placenta without hemorrhage, delivered') were linked to the LB type of end by default. In cases where they coexisted with a stillborn code, the LB type of end was prioritized. This limitation will be removed in the next versions.
 
 Elective terminations (T) may also be due to malformation, but this information is not retained by the pregnancy algorithm. See section below.
 
 The type of end 'unknown' has a different interpretation according to the data source. In many data sources there is a threshold (12 weeks or 20 weeks) after which the recording of an end of pregnancy is assumed to be granted. Also in data sources capturing all the hospitalizations of the underlying population it can be assumed that all end of pregnancies after 20 weeks of pregnancy are recorded. In such data sources, an unknown type of end must be interpreted as an early miscarriage or a termination.
 
-A short duration of the pregnancy (distance between pregnancy_start_date and pregnancy_end_date smaller than a threshold) in a pregnancy with a LB or SB is a good indicator of pre-term birth or extreme pre-term birth.
+A short duration of the pregnancy in a pregnancy with a LB or SB is a good indicator of pre-term birth or extreme pre-term birth (distance between pregnancy_start_date and pregnancy_end_date lowerer than a corresponding threshold).
 
 ## Re-use of output datasets to query the data source
 
