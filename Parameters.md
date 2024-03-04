@@ -1,3 +1,5 @@
+The **g_export** folder contains the _Parameters.csv_ table, which includes a description of the parameters used for the data source that ran the script:
+
 |    | datasources                                      | DAP          |
 |----|--------------------------------------------------|--------------|
 | 1  | datasource_with_prompt                           | 0-1          |
@@ -18,6 +20,9 @@
 | 16 | gap_allowed_red_record                           | 56 (default) |
 | 17 | max_gestage_yellow_no_LB                         | 0-300        |
 
+
+
+### Description
 
 * **1) datasource_with_prompt**: the data sources present in this list  have records of SURVEY_ID that can be used to detect pregnacies (prompt)
 
