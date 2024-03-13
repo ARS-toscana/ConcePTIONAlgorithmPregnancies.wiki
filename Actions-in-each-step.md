@@ -20,17 +20,7 @@
 
 In this step we associate with each record retrieved from conceptsets its start date, end date and type of end.
 
-Type of end of pregnancy definition: 
-* if concepset is **Birth_narrow**, **Preterm**, **Atterm**, **Postterm**, **Livebirth**, **procedures_end_livebirth**, then the type of end is **LB** 
-* if concepset is **Stillbirth**, then the type of end is **SB**
-* if concepset is **Interruption**, **procedures_termination**, **ABORTION_MEDICINES**, then the type of end is **T**
-* if concepset is **Spontaneousabortion**, **procedures_spontaneous_abortion**, then the type of end is **SA**
-* if concepset is **Ectopicpregnancy**, **procedures_ectopic**, then the type of end is **ECT**
-
-for all the others concepsets the type of end is **UNK**
-
-
-
+The mapping between the conceptsets and the types of end is stored in the document [at this link](https://docs.google.com/spreadsheets/d/1TA1J9UGHsrbme49aP2j7CHUYd9xh1HUICPiBTyIs0s8/edit#gid=2014920389).
 
 ## step_02_03_T2.2_create_pregnancies_from_itemsets
 <br>
