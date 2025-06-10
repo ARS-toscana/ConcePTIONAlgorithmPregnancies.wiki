@@ -9,7 +9,7 @@ To verify a specific list of pregnancies, follow these steps:
    - **`dirinput` (line 17):**  
      Set this to the input directory path. It should match the one used in the `to_run.R` file located in the same folder.
 
-   - **`list_of_pregnancy_id_to_be_retrieved`:**  
+   - **`list_of_pregnancy_id_to_be_retrieved` (line 20):**  
      Provide the list of `pregnancy_id`s you wish to verify. Example:
      ```r
      list_of_pregnancy_id_to_be_retrieved <- c("preg1", "preg2", "preg3")
