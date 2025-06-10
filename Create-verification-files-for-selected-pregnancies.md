@@ -15,5 +15,5 @@ To verify a specific list of pregnancies, follow these steps:
      list_of_pregnancy_id_to_be_retrieved <- c("preg1", "preg2", "preg3")
      ```
 
-3. Run the script to perform the verification.
+3. Run the script.
 
