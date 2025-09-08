@@ -164,13 +164,8 @@ concept_set_codes_pregnancy_datasource[["others"]][["DatasourceName"]][["coding_
 
 <br>
 
-
-* **datasource_that_does_not_modify_PROMPT**: the data sources present in this list want to prevent dates retrieved from prompts from being modified.
-
 * **meaning_start_not_implying_pregnancy**: meaning that by themselves do not imply the existence of pregnancy
 
-* _meaning selection_: it is possible to select meanigs that will not be used to build the pregnancy cohort (contact ARS to implement)
 ```
-datasource_that_does_not_modify_PROMPT <- c("DatasourceName")
 meaning_start_not_implying_pregnancy <- c("Meaning_1", ...., "Meaning_n") 
 ```
