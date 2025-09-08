@@ -29,7 +29,7 @@ datasources_with_EUROCAT <- c("ARS", "other datasource name", "EXAMPLE_DATASOURC
 ### Parameters for reconciliation / predictions  
 
 - **datasources_that_end_red_pregnancies**: Data sources where pregnancies consisting only of *red* records end on the date of the most recent record  
-- **datasource_that_does_not_modify_PROMPT**: Data sources where the PROMPT information is not modified
+- **datasources_that_do_not_modify_PROMPT**: Data sources where the PROMPT information is not modified
 - **datasources_that_do_not_use_RF**: Data sources that do not apply predictive models to estimate the pregnancy start 
 - **max_gestage_yellow_no_LB**: Maximum gestational age for *yellow* pregnancies without a live birth (defined per data source) 
 - **gap_allowed_red_record**: Maximum allowed gap (in days) for *red* records (default = 56, but may vary by data source)  
