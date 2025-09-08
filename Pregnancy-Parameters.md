@@ -52,14 +52,15 @@ datasources_with_EUROCAT <- c("ARS", "other datasource name", "EXAMPLE_DATASOURC
 
 <br>
 
-* **meaning_of_survey_pregnancy**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning (related to the mother) must be filled in, in order to retrieve your records from SURVEY_ID.
+* **meaning_of_survey_pregnancy**: if your data source is included in the **datasource_with_prompt** list in 00_parameters_pregnancy, please add here the value of the `survey_meaning` variable, used in SURVEY_ID, related to the type of pregnancy outcome (associated with the mother)
 
-* **meaning_of_survey_pregnancy_child**: If your data source name is in the list **datasource_with_prompt** in 00_parameters_pregnancy, the values of the variable survey_meaning_child (related to the child) must be filled in, in order to retrieve your records from SURVEY_ID.
-
-* **meaning_of_relationship_child**: If your data source name is in the list **datasource_with_prompt_child** in 00_parameters_pregnancy, please insert the values of meaning_of_relationship (used in PERSON_RELATIONSHIP) that asses the mother-child relationship
+* **meaning_of_survey_pregnancy_child**:  if your data source is included in the **datasource_with_prompt** list in 00_parameters_pregnancy, please add here the value of the `survey_meaning` variable, used in SURVEY_ID, related to the type of pregnancy outcome (associated with the child)
 
 
-* **meaning_of_visit_pregnancy**: If your data source name is in the list **datasource_with_visit_occurrence_prompt ** in 00_parameters_pregnancy, the values of the variable meaning_of_visit_pregnancy must be filled in, in order to retrieve your records from VISIT_OCCURRENCE.
+* **meaning_of_relationship_child**: if your data source is included in the **datasource_with_prompt_child** list in 00_parameters_pregnancy, please insert the values of meaning_of_relationship (used in PERSON_RELATIONSHIP) that asses the mother-child relationship
+
+
+* **meaning_of_visit_pregnancy**: if your data source is included in the **datasource_with_visit_occurrence_prompt** list in 00_parameters_pregnancy, please add here the values of the variable meaning_of_visit used in VISIT_OCCURRENCE.
 
 ```
 meaning_of_survey_pregnancy[["DatasourceName"]][["livebirth_or_stillbirth"]] <- list("survey_meaning_LB")
