@@ -1,33 +1,47 @@
-## 00_parameters_pregnancy.R
+# 00_parameters_pregnancy.R  
+In this script, the name of each **data source** must be added to the appropriate list below. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data.
 
-<br>
+### Datasource parameters: stream/sources used  
 
-* **datasources_EUROCAT**: the data sources present in this list have the EUROCAT table
-
-* **datasource_with_itemsets_stream_from_medical_obs**: the data sources present in this list have records of MEDICAL_OBSERVATIONS that can be used to detect pregnacies (itemsets)
-
-* **datasource_with_prompt**: the data sources present in this list  have records of SURVEY_ID that can be used to detect pregnacies (prompt), 
-
-* **datasource_with_visit_occurrence_prompt**: the data sources present in this list have records of VISIT_OCCURENCE that can be used to detect pregnancies (prompt) 
-
-* **datasource_with_procedures**: the data sources present in this list have records of PROCEDURES that can be used to detect pregnancies (conceptset)
-
-* **datasource_with_prompt_child**: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child (intead of the mother)
-
-* **datasource_with_related_id_correspondig_to_child**: the data sources present in this list have records in SURVEY_ID/SURVEY_OBSERVATION that are related to the child, and in PERSON_RELATIONSHIP the person_id is related to the mother, and the related_id corresponds to the chils
+- **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+- **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
+- **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies  
+- **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  
+- **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)  
+- **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  
+- **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
+- **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
+- **datasource_with_related_id_correspondig_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)  
+- **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 
 
-
+###### Example: adding "EXAMPLE_DATASOURCE", a data source that includes the EUROCAT table
+###### Before
 ```
-datasources_EUROCAT <- c("DatasourceName") 
-datasource_with_itemsets_stream_from_medical_obs <- c("DatasourceName")
-datasource_with_prompt <- c("DatasourceName")
-datasource_with_visit_occurrence_prompt <- c("DatasourceName")
-datasource_with_procedures <- c("DatasourceName") 
-datasource_with_medical_observations_prompt <- c("DatasourceName") 
-datasource_with_prompt_child <- c("DatasourceName") 
-datasource_with_related_id_correspondig_to_child <- c("DatasourceName") 
+datasources_with_EUROCAT <- c("ARS", "other datasource name")
 ```
+###### After:
+```r
+datasources_with_EUROCAT <- c("ARS", "other datasource name", "EXAMPLE_DATASOURCE")
+```
+
+
+### Parameters for reconciliation / predictions  
+
+- **datasources_that_end_red_pregnancies**: Data sources where pregnancies consisting only of *red* records end on the date of the most recent record  
+- **datasource_that_does_not_modify_PROMPT**: Data sources where the PROMPT information is not modified
+- **datasources_that_do_not_use_RF**: Data sources that do not apply predictive models to estimate the pregnancy start 
+- **max_gestage_yellow_no_LB**: Maximum gestational age for *yellow* pregnancies without a live birth (defined per data source) 
+- **gap_allowed_red_record**: Maximum allowed gap (in days) for *red* records (default = 56, but may vary by data source)  
+- **maxgap**: maximum gap within which pregnancies are considered implausible before or after another pregnancy (default = 28)
+- **maxgap_specific_meanings**: Maximum gap defined for specific meanings (per data source).
+
+
+### Parameters for description (Dummy tables / HTML)  
+
+- **year_start_descriptive / year_end_descriptive**: period used for descriptive statistics  
+- **year_start_manuscript / year_end_manuscript**: period used for manuscript outputs  
+- **description_period**: extra descriptive periods defined per data source (optional)  
 
 
 <br>
