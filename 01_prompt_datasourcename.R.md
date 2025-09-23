@@ -22,7 +22,7 @@ If your datasource is included in the **datasource_with_prompt** list in `00_par
 Complete the parameters below depending on the lists defined in `00_parameters_pregnancy`:
 
 - **`meaning_of_survey_pregnancy`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`),related to the type of pregnancy outcome (associated with the **mother**).
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **mother**).
 
 - **`meaning_of_survey_pregnancy_child`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **child**).
