@@ -2,7 +2,6 @@
 
 If your datasource is included in the datasource_with_prompt list in 00_parameters_pregnancy, please follow these steps:
 
----
 
 ## 1) Create the itemsets file
 - Go to the `02_itemsets` folder.  
@@ -12,14 +11,12 @@ If your datasource is included in the datasource_with_prompt list in 00_paramete
   For example, if your datasource name is **ARS**, rename the file as:  
   `02_itemsets_ARS.R`
 
----
 
 ## 2) Update the file
 - Open the renamed file.  
 - Replace every occurrence of **`TO_ADD`** with the name of your datasource  
   (using *Find and Replace* is recommended).
 
----
 
 ## 3) Fill in the parameters
 Complete the following parameters inside your datasource file:
@@ -36,7 +33,6 @@ Complete the following parameters inside your datasource file:
 - **`dictonary_of_itemset_PregnancyTest`**  
   Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
----
 
 ## Example structure
 
