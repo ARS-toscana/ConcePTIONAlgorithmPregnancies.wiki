@@ -9,8 +9,9 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
 5. [Structure of the script](https://ars-toscana.github.io/ConcePTIONAlgorithmPregnancies/)
 6. [Actions in each step](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Actions-in-each-step)
 7. Parameters to be set: 
-    1. [Program Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Program-Parameters)
-    2. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Pregnancy-Parameters)
+    1. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Pregnancy-Parameters)
+    2. [01_prompt_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/01_prompt_NEW_DATASOURCE.R)
+    3. [02_itemset_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/02_itemset_NEW_DATASOURCE.R)
 8. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-this-script)
 9. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm)
 10. [Instructions to create verification files for selected pregnancies](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Create-verification-files-for-selected-pregnancies)
