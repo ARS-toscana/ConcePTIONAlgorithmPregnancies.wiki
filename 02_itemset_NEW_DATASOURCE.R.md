@@ -57,13 +57,12 @@ itemset_AVpair_pregnancy[["END_ABORTION"]][[files[i]]][["DatasourceName"]] <- li
 itemset_AVpair_pregnancy[["TYPE"]][[files[i]]][["DatasourceName"]] <- list(list("so_source_table","so_source_column")) 
 
 ### DICTIONARY OF TYPE 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["LB"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SB"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SA"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["T"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["MD"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["ECT"]] <- list(list("so_source_table","VariableValue")) 
-dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["UNK"]] <- list(list("so_source_table","VariableValue")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["LB"]] <- list(list("so_source_table","DictionaryOfLB")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SB"]] <- list(list("so_source_table","DictionaryOfSB")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["SA"]] <- list(list("so_source_table","DictionaryOfSA")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["T"]] <- list(list("so_source_table","DictionaryOfT")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["ECT"]] <- list(list("so_source_table","DictionaryOfECT")) 
+dictonary_of_itemset_pregnancy[["TYPE"]][["DatasourceName"]][["UNK"]] <- list(list("so_source_table","DictionaryOfUNK")) 
 
 ##### FROM MEDICAL_OBSERVATION
 itemsetMED_AVpair_pregnancy[["LastMestrualPeriod"]][[files[i]]][["DatasourceName"]] <- list(list("mo_source_table","mo_source_column")) 
