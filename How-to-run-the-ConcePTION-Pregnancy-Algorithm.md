@@ -139,24 +139,21 @@ If your datasource is included in the **datasource_with_itemsets_stream_from_med
 
 ### C.
 
+If your datasource is included in the **datasource_with_visit_occurrence_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
+
+
 <br>
 <br>
 
 ### D.
 
-<br>
-<br>
-
-### E.
+If your datasource is included in the **datasource_with_person_rel_table** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
 
 <br>
 <br>
 
 
-### F.
 
-<br>
-<br>
 
 
 ## 4. Run
