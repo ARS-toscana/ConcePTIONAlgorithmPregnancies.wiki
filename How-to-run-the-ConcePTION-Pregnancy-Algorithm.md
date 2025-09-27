@@ -100,34 +100,63 @@ The figure below shows the file you need to modify, according to the list where 
   <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="40%">
 </p>
 
+<br>
+<br>
 
+#### A. 
 
-#### 1. If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy`, please follow these steps:
-
-
-1) Create the prompt file
-- Go to the `01_prompt` folder.  
-- You will find the template file:  
-  `01_prompt_NEW_DATASOURCE.R`  
-- Rename it using the name of your datasource.  
-  For example, if your datasource name is **ARS**, rename the file as:  
-  `01_prompt_ARS.R`
-
-
-2) Update the file
-- Open the renamed file.  
-- Replace every occurrence of **`TO_ADD`** with the name of your datasource  
-  (using *Find and Replace* is recommended).
-
-
-3) Fill in the parameters
-Complete the parameters below depending on the lists defined in `00_parameters_pregnancy`:
+If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
 
 - **`meaning_of_survey_pregnancy`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **mother**).
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
 
 - **`meaning_of_survey_pregnancy_child`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **child**).
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
+
+
+If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `02_itemset_datasource.R`:
+
+- **`itemset_AVpair_pregnancy`**  
+  Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
+
+<br>
+<br>
+
+### B.
+
+If your datasource is included in the **datasource_with_itemsets_stream_from_medical_obs** list in `00_parameters_pregnancy` fill in the following parameters in `02_itemset_datasource.R`:
+
+- **`itemsetMED_AVpair_pregnancy`**  
+  Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
+
+- **`dictonary_of_itemset_PregnancyTest`**  
+  Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
+
+
+
+<br>
+<br>
+
+### C.
+
+<br>
+<br>
+
+### D.
+
+<br>
+<br>
+
+### E.
+
+<br>
+<br>
+
+
+### F.
+
+<br>
+<br>
 
 
 ## 4. Run
