@@ -83,6 +83,12 @@ datasources_with_EUROCAT <- c("ARS", "other datasource name")
 
 
 
+<p align="center">
+  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="40%">
+</p>
+
+
+
 
 ## 4. Run
 
