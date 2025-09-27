@@ -203,4 +203,14 @@ If your datasource is included in the **datasource_with_person_rel_table** list 
 
 ---
 
+Once all parameters have been set, save all the related files. Then, from the `to_run.R` file, select all the lines and press **Run**.
+
+<br>
+<br>
+
+
+
 ## 5. Review the results
+
+If the algorithm has run correctly, you will find the file **`HTML_pregnancy_description.html`** inside the `g_describe_HTML` folder. Open the file and check the results to verify that all tables have been processed correctly.
+
