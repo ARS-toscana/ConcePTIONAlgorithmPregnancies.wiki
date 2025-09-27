@@ -55,9 +55,7 @@ If everything has worked correctly, the console will return the name of your dat
 
 ## 3. Configure the parameters
  
-In the script **00_parameters_pregnancy.R**, the name of the data source must be added to the appropriate list. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data.
-
-### Datasource parameters: stream/sources used  
+In the script **00_parameters_pregnancy.R**, the name of the data source must be added to the appropriate list. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
 
 - **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 - **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
@@ -81,13 +79,55 @@ datasources_with_EUROCAT <- c("other datasource name")
 datasources_with_EUROCAT <- c("ARS", "other datasource name")
 ```
 
+<br>
+<br>
 
+If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`) or **itemset**, you need to modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
+
+- **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
+
+- **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
+
+The figure below shows the file you need to modify, according to the list where your data source is included.
+
+
+<br>
+<br>
 
 <p align="center">
   <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="40%">
 </p>
 
 
+
+#### 1. If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy`, please follow these steps:
+
+
+1) Create the prompt file
+- Go to the `01_prompt` folder.  
+- You will find the template file:  
+  `01_prompt_NEW_DATASOURCE.R`  
+- Rename it using the name of your datasource.  
+  For example, if your datasource name is **ARS**, rename the file as:  
+  `01_prompt_ARS.R`
+
+
+2) Update the file
+- Open the renamed file.  
+- Replace every occurrence of **`TO_ADD`** with the name of your datasource  
+  (using *Find and Replace* is recommended).
+
+
+3) Fill in the parameters
+Complete the parameters below depending on the lists defined in `00_parameters_pregnancy`:
+
+- **`meaning_of_survey_pregnancy`**  
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **mother**).
+
+- **`meaning_of_survey_pregnancy_child`**  
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (associated with the **child**).
 
 
 ## 4. Run
