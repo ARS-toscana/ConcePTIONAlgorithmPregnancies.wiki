@@ -141,6 +141,8 @@ If your datasource is included in the **datasource_with_itemsets_stream_from_med
 
 If your datasource is included in the **datasource_with_visit_occurrence_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
 
+- **`meaning_of_visit_pregnancy`**  
+  Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
 
 <br>
 <br>
@@ -148,6 +150,11 @@ If your datasource is included in the **datasource_with_visit_occurrence_prompt*
 ### D.
 
 If your datasource is included in the **datasource_with_person_rel_table** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
+
+
+- **`meaning_of_relationship_child`**  
+  Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
+
 
 <br>
 <br>
