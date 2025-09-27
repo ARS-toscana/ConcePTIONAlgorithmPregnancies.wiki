@@ -48,7 +48,7 @@ If everything has worked correctly, the console will return the name of your dat
 
 
 <p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png" width="60%">
+  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png" width="70%">
 </p>
 
 ---
