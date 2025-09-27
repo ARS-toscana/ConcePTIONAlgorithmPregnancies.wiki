@@ -27,6 +27,28 @@ Download the latest release from the **Releases** section, as shown in the figur
 
 ## 2. Set the input directory
 
+To correctly set the input directory (the folder where the data extraction you want to run the Pregnancy Algorithm on is located), open the **`to_run`** file inside the folder you just downloaded and follow these steps:
+
+ 
+1. Insert the path to your input directory on the line `"dirinput"`, exactly as shown in the figure.  
+   - On **Windows**, make sure to use `\\` as separators and end the path with `\\`.  
+     Example:  
+     ```text
+     "C:\\Users\\giorg\\Desktop\\My data extraction\\"
+     ```  
+   - On other systems (macOS, Linux), write the path using the usual format for your operating system (e.g. `text "C:\Users\giorg\Desktop\My data extraction\" `.  
+2. Save the file.  
+3. Select all the lines in **`to_run`** up to `source(paste0(thisdir,"/p_parameters/01_parameters_program.R")) ` and run them by clicking the **Run** button, exactly as shown in the figure.
+
+If everything has worked correctly, the console will return the name of your data source, as reported in the **CDM_SOURCE** table of your data extraction. Please make sure to take note of this name, as it will be required later to configure the parameters.
+
+
+<br>
+<br>
+
+
+<img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png" width="60%">
+
 ---
 
 ## 3. Configure the parameters
