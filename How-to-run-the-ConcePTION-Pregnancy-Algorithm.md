@@ -97,7 +97,7 @@ The figure below shows the file you need to modify, according to the list where 
 <br>
 
 <p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="40%">
+  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="50%">
 </p>
 
 <br>
