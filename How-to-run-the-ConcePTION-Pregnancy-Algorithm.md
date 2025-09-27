@@ -201,7 +201,6 @@ If your datasource is included in the **datasource_with_person_rel_table** list 
 
 ## 4. Run
 
----
 
 Once all parameters have been set, save all the related files. Then, from the `to_run.R` file, select all the lines and press **Run**.
 
