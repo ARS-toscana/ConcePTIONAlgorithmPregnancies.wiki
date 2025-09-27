@@ -14,6 +14,15 @@ This guide provides step-by-step instructions on how to run the Pregnancy Algori
 
 ## 1. Download the latest release
 
+Download the latest release from the **Releases** section, as shown in the figure, and unzip it into any directory of your choice on your local machine.
+
+<br>
+<br>
+
+
+![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/download.png) 
+
+
 ---
 
 ## 2. Set the input directory
