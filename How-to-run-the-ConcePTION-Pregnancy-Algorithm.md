@@ -27,8 +27,8 @@ Download the latest release from the **Releases** section, as shown in the figur
 
 ![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/download.png) 
 
-
----
+<br>
+<br>
 
 ## 2. Set the input directory
 
@@ -56,7 +56,8 @@ If everything has worked correctly, the console will return the name of your dat
   <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png" width="70%">
 </p>
 
----
+<br>
+<br>
 
 ## 3. Configure the parameters
  
