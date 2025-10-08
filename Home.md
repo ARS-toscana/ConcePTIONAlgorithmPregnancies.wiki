@@ -1,19 +1,48 @@
-Welcome to the ConcePTIONAlgorithmPregnancies wiki!
+# ConcePTION Algorithm Pregnancies
 
+Welcome to the wiki of the **ConcePTION Algorithm Pregnancies** project.  
+This documentation describes the logic, parameters, scripts, and outputs used for identifying and processing pregnancies in the ConcePTION Algorithm.
 
-## Table of contents
-1. [Introduction](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Introduction)
-2. [Data model of the pregnancy list](https://docs.google.com/spreadsheets/d/1MIXsyoahWilwsWFELRz0ZOscJCBSha5qySMu9unxObI/edit#gid=0) 
-3. [Descriptive of the pregnancies and other output](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Descriptive-of-the-pregnancies-and-other-output)
-4. [Codebooks of all intermediate datasets](https://drive.google.com/drive/u/0/folders/1gDZ1WLhwC0mLZ54H1tgwgTVMQMpts8uu) 
-5. [Structure of the script](https://ars-toscana.github.io/ConcePTIONAlgorithmPregnancies/)
-6. [Actions in each step](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Actions-in-each-step)
-7. Parameters to be set: 
-    1. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Pregnancy-Parameters)
-    2. [01_prompt_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/01_prompt_NEW_DATASOURCE.R)
-    3. [02_itemset_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/02_itemset_NEW_DATASOURCE.R)
-8. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-the-ConcePTION-Pregnancy-Algorithm)
-9. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm)
-10. [Instructions to create verification files for selected pregnancies](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Create-verification-files-for-selected-pregnancies)
-11. [Re‐use of the algorithm output to assess outcome of pregnancy](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Re%E2%80%90use-of-the-algorithm-output-to-assess-outcome-of-pregnancy)
-12. [Output Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Output-Parameters)
+---
+
+## 🧭 Custom Table of Contents
+- [Introduction](Introduction)
+- [Pregnancy list data model](Data-model-of-the-pregnancy-list)
+- [Pregnancy descriptives and other outputs](Descriptive-of-the-pregnancies-and-other-output)
+- [Codebooks of intermediate datasets](Codebooks-of-all-intermediate-datasets)
+- [Script structure](Structure-of-the-script)
+- [Actions in each step](Actions-in-each-step)
+- [Parameters to be set](#parameters-to-be-set)
+  - [Pregnancy Parameters](Pregnancy-Parameters)
+  - [01_prompt_NEW_DATASOURCE.R](01_prompt_NEW_DATASOURCE.R)
+  - [02_itemset_NEW_DATASOURCE.R](02_itemset_NEW_DATASOURCE.R)
+- [How to run this script](How-to-run-this-script)
+- [Pregnancy algorithm verification instructions](Instructions-to-verify-the-pregnancy-algorithm)
+- [Create verification files for selected pregnancies](Instructions-to-create-verification-files-for-selected-pregnancies)
+- [Re-use of the algorithm output to assess pregnancy outcome](Re-use-of-the-algorithm-output-to-assess-outcome-of-pregnancy)
+- [Output parameters](Output-Parameters)
+
+---
+
+## Introduction
+See the [Introduction](Introduction) page for an overview of the ConcePTION Pregnancy Algorithm, its objectives, and key operational definitions.
+
+---
+
+## Parameters to be set
+The project requires several parameters to be configured before running the scripts:
+
+- **Pregnancy Parameters** – define key settings for pregnancy identification.  
+- **01_prompt_NEW_DATASOURCE.R** – prepares the input data for the algorithm.  
+- **02_itemset_NEW_DATASOURCE.R** – generates itemset definitions used in pregnancy identification.
+
+Visit the respective wiki pages for detailed explanations.
+
+---
+
+## Additional resources
+For further information or updates:
+- Visit the main repository: [ARS-toscana/ConcePTIONAlgorithmPregnancies](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies)
+- See the extended documentation on the [ConcePTION project website](https://www.imi-conception.eu/)
+
+---
