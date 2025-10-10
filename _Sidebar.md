@@ -4,7 +4,6 @@
 * [[Codebooks of all intermediate datasets]]
 * [[Structure of the script]]
 * [[Actions in each step]]
-Parameters to be set:
 * [[Pregnancy Parameters]]
 * [[01_prompt_NEW_DATASOURCE.R]]
 * [[02_itemset_NEW_DATASOURCE.R]]
