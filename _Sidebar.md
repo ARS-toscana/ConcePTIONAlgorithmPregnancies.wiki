@@ -7,7 +7,7 @@
 * [[Pregnancy Parameters]]
 * [[01_prompt_NEW_DATASOURCE.R]]
 * [[02_itemset_NEW_DATASOURCE.R]]
-* [[How to run this script]]
+* [[How to run the ConcePTION Pregnancy Algorithm]]
 * [[Instructions to verify the pregnancy algorithm]]
 * [[Instructions to create verification files for selected pregnancies]]
 * [[Re‐use of the algorithm output to assess outcome of pregnancy]]
