@@ -6,7 +6,7 @@
 * [[Actions in each step]]
 * [[Parameters to be set]]
 * [[How to run the ConcePTION Pregnancy Algorithm]]
-* [[Instructions to verify the pregnancy algorithm]]
+* [[Instructions to validate the pregnancy algorithm]]
 * [[Instructions to create verification files for selected pregnancies]]
 * [[Re‐use of the algorithm output to assess outcome of pregnancy]]
 * [[Output Parameters]]
