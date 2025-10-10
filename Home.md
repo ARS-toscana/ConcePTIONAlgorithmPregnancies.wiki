@@ -8,7 +8,7 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
 4. [Codebooks of all intermediate datasets](https://drive.google.com/drive/u/0/folders/1gDZ1WLhwC0mLZ54H1tgwgTVMQMpts8uu) 
 5. [Structure of the script](https://ars-toscana.github.io/ConcePTIONAlgorithmPregnancies/)
 6. [Actions in each step](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Actions-in-each-step)
-7. Parameters to be set: 
+7. [Parameters to be set](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Parameters-to-be-set) 
     1. [Pregnancy Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Pregnancy-Parameters)
     2. [01_prompt_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/01_prompt_NEW_DATASOURCE.R)
     3. [02_itemset_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/02_itemset_NEW_DATASOURCE.R)
