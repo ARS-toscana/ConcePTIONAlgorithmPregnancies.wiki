@@ -61,7 +61,22 @@ If everything has worked correctly, the console will return the name of your dat
 
 ## 3. Configure the parameters
  
-In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the appropriate list. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
+In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the appropriate list. 
+
+###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
+###### Before
+```
+datasources_with_EUROCAT <- c("other_datasource_name")
+```
+###### After:
+```r
+datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
+```
+
+<br>
+<br>
+
+Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
 
 
 
@@ -77,18 +92,7 @@ In the script **00_parameters_pregnancy.R**, located in the folder **p_parameter
 10. **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 
 
-###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
-###### Before
-```
-datasources_with_EUROCAT <- c("other datasource name")
-```
-###### After:
-```r
-datasources_with_EUROCAT <- c("ARS", "other datasource name")
-```
 
-<br>
-<br>
 
 If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`) or **itemset**, you need to modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
 
