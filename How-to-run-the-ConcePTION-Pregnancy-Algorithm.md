@@ -63,16 +63,16 @@ If everything has worked correctly, the console will return the name of your dat
  
 In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the appropriate list. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
 
-- **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
-- **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
-- **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies  
-- **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  
-- **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)  
-- **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  
-- **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
-- **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
-- **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)  
-- **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
+A. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+B. **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
+C. **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies  
+D. **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  
+E. **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)  
+F. **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  
+G. **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
+H. **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
+I. **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)  
+J. **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 
 
 ###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
