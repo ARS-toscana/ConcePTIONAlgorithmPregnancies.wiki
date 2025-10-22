@@ -108,17 +108,15 @@ The figure below shows the file you need to modify, according to the list where 
 
 More specifically, follow the instructions below.
 
-1. If your data source is **EUROCAT** you don't need to set any parametres.
+  1. If your data source is **EUROCAT** you don't need to set any parametres.
 
 2. If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`), you need modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
 
 
- **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
+   -  **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
 
-#### A. 
-
-- **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+   -  **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
 #### B. 
