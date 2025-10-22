@@ -78,7 +78,7 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 <br>
 
 
-These are all the possible streams/sources that could be "activated":
+These are all the possible streams/sources that can be "activated":
 
 1. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 2. **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
@@ -91,16 +91,7 @@ These are all the possible streams/sources that could be "activated":
 9. **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)  
 10. **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 
-
-
-
-If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`) or **itemset**, you need to modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
-
-- **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
-  For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
-
-- **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
-  For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
+More specifically, follow the instructions below
 
 The figure below shows the file you need to modify, according to the list where your data source is included.
 
@@ -114,6 +105,21 @@ The figure below shows the file you need to modify, according to the list where 
 
 <br>
 <br>
+
+
+
+1. If your data source is **EUROCAT** you don't need to set any parametres.
+
+2. If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`) or **itemset**, you need to modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
+
+- **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
+
+- **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
+
+
+
 
 #### A. 
 
