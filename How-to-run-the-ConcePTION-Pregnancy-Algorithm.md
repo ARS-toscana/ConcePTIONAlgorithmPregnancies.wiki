@@ -61,7 +61,8 @@ If everything has worked correctly, the console will return the name of your dat
 
 ## 3. Configure the parameters
  
-In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the appropriate list. 
+In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the list associates to the streams/sources that you want ot "activate". To do this you have to modify the script as follows: 
+
 
 ###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
 ###### Before
@@ -76,9 +77,8 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 <br>
 <br>
 
-Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
 
-
+These are all the possible streams/sources that could be "activated":
 
 1. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 2. **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
