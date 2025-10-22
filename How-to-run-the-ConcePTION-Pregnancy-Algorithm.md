@@ -63,7 +63,9 @@ If everything has worked correctly, the console will return the name of your dat
  
 In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the appropriate list. Adding a data source name to the following lists will "activate" the scripts that process the associated streams/sources, or will modify how the scripts process the data:
 
-``A. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+
+
+*A. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 B. **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt detection)  
 C. **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies  
 D. **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  
