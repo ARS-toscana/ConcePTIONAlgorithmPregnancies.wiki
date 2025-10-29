@@ -111,7 +111,7 @@ More specifically, follow the instructions below.
 #### EUROCAT (1) 
 If your data source is **EUROCAT** you don't need to set any parametres.
 
-#### PROMPT (2, 5 and 7)
+#### PROMPT (3, 4 and 7)
 If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
 
 - Rename: 
@@ -154,7 +154,7 @@ If your data source is included in a list related to **prompt**, you need rename
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
 
 
-### ITEMSETS (4)
+### ITEMSETS (2)
 
 If your data source is included in a list related to **itemsets**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
@@ -179,7 +179,8 @@ If your data source is included in a list related to **itemsets**, you need rena
   Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
 
-
+<br>
+<br>
 
 
 
