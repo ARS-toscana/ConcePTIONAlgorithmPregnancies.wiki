@@ -160,7 +160,7 @@ If your data source is included in a list related to **prompt**, you need rename
 <br>
 <br>
 
-### B.
+### ITEMSEPT (4)
 
 If your datasource is included in the **datasource_with_itemsets_stream_from_medical_obs** list in `00_parameters_pregnancy` fill in the following parameters in `02_itemset_datasource.R`:
 
