@@ -96,21 +96,35 @@ If your data source is included in a list related to **prompt**, you need rename
 #### Modify: 
 
   - **`01_prompt_NEW_DATASOURCE.R`**
-    - **`meaning_of_survey_pregnancy`**  
+
+    - **`meaning_of_survey_pregnancy`** 
+ 
       Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
+
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A1.png)
+
     - **`meaning_of_survey_pregnancy_child`**  
+
       Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
+
     - **`meaning_of_visit_pregnancy`**  
+
       Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
+
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/C.png)
+
     - **`meaning_of_relationship_child`**  
+
       Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
+
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/D.png)
 
   - **`02_itemset_NEW_DATASOURCE.R`**
-    - **`itemset_AVpair_pregnancy`**  
+
+    - **`itemset_AVpair_pregnancy`** 
+ 
       Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
+
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
 
 ### ITEMSETS (2)
@@ -126,12 +140,18 @@ If your data source is included in a list related to **itemsets**, you need rena
 
   - **`02_itemset_NEW_DATASOURCE.R`**
 
-    - **`meaning_of_survey_pregnancy`**  
+    - **`meaning_of_survey_pregnancy`** 
+ 
       Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
+
     - **`itemsetMED_AVpair_pregnancy`**  
+
       Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
+
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/B.png)
+
     - **`dictonary_of_itemset_PregnancyTest`**  
+
       Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
 
