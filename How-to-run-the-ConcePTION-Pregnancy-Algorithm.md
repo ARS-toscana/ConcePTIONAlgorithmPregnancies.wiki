@@ -181,6 +181,7 @@ If your data source is included in a list related to **itemsets**, you need rena
 
     - **`itemsetMED_AVpair_pregnancy`**  
   Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
+      ![C]("https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/B.png" width="70%">)
 
     - **`dictonary_of_itemset_PregnancyTest`**  
   Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
@@ -189,9 +190,7 @@ If your data source is included in a list related to **itemsets**, you need rena
 <br>
 
 
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/B.png" width="70%">
-</p>
+
 
 <br>
 <br>
