@@ -125,13 +125,17 @@ If your data source is included in a list related to **prompt**, you need rename
 
   - **`01_prompt_NEW_DATASOURCE.R`**
 
-  - **`02_itemset_NEW_DATASOURCE.R`**
 
-  - **`meaning_of_survey_pregnancy`**  
+
+   - **`meaning_of_survey_pregnancy`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
 
-  - **`meaning_of_survey_pregnancy_child`**  
+   - **`meaning_of_survey_pregnancy_child`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
+
+   - **`meaning_of_relationship_child`**  
+
+
 
 <br>
 
@@ -141,6 +145,8 @@ If your data source is included in a list related to **prompt**, you need rename
 </p>
 
 <br>
+
+  - **`02_itemset_NEW_DATASOURCE.R`**
 
 
 - **`itemset_AVpair_pregnancy`**  
