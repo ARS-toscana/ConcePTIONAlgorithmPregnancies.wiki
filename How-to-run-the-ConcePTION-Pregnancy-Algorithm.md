@@ -107,11 +107,13 @@ The figure below shows the file you need to modify, according to the list where 
 <br>
 
 More specifically, follow the instructions below.
+#### EUROCAT (1) 
+If your data source is **EUROCAT** you don't need to set any parametres.
 
-  1. If your data source is **EUROCAT** you don't need to set any parametres.
+#### PROMPT (2, 5 and 7)
+If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
 
-2. If your data source is included in a list related to **prompt** (including `PERSON_RELATIONSHIP`), you need modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
-
+- Rename: 
 
    -  **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
@@ -119,14 +121,16 @@ More specifically, follow the instructions below.
    -  **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
-#### B. 
+- Modify: 
 
-If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
+  - **`01_prompt_NEW_DATASOURCE.R`**
 
-- **`meaning_of_survey_pregnancy`**  
+  - **`02_itemset_NEW_DATASOURCE.R`**
+
+  - **`meaning_of_survey_pregnancy`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
 
-- **`meaning_of_survey_pregnancy_child`**  
+  - **`meaning_of_survey_pregnancy_child`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
 
 <br>
