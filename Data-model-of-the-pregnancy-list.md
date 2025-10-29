@@ -1,1 +1,1 @@
-Here you can find the [data model of the pregnancy list](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Data-model-of-the-pregnancy-list)
+Here you can find the [data model of the pregnancy list](https://docs.google.com/spreadsheets/d/1MIXsyoahWilwsWFELRz0ZOscJCBSha5qySMu9unxObI/edit?gid=0#gid=0)
