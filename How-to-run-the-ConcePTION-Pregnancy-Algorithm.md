@@ -14,26 +14,18 @@ This guide provides step-by-step instructions on how to run the Pregnancy Algori
 
 <br>
 
-
-
 ## 1. Download the latest release
 
 Download the latest release from the **Releases** section, as shown in the figure, and unzip it into any directory of your choice on your local machine.
 
-<br>
-<br>
+![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/download.png) 
 
-
-![img](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/download.png) 
-
-<br>
 <br>
 
 ## 2. Set the input directory
 
 To correctly set the input directory (the folder where the data extraction you want to run the Pregnancy Algorithm on is located), open the **`to_run`** file inside the folder you just downloaded and follow these steps:
 
- 
 1. Insert the path to your input directory on the line `"dirinput"`, exactly as shown in the figure.  
    - On **Windows**, make sure to use `\\` as separators and end the path with `\\`.  
      Example:  
@@ -46,22 +38,13 @@ To correctly set the input directory (the folder where the data extraction you w
 
 If everything has worked correctly, the console will return the name of your data source, as reported in the **CDM_SOURCE** table of your data extraction. Please make sure to take note of this name, as it will be required later to configure the parameters.
 
+![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png)
 
-<br>
-<br>
-
-
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/dirinput.png" width="70%">
-</p>
-
-<br>
 <br>
 
 ## 3. Configure the parameters
  
 In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the list associates to the streams/sources that you want ot "activate". To do this you have to modify the script as follows: 
-
 
 ###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
 ###### Before
@@ -72,9 +55,6 @@ datasources_with_EUROCAT <- c("other_datasource_name")
 ```r
 datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 ```
-
-<br>
-<br>
 
 
 These are all the possible streams/sources that can be "activated":
@@ -95,95 +75,73 @@ These are all the possible streams/sources that can be "activated":
 
 The figure below shows the file you need to modify, according to the list where your data source is included.
 
-
-
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="60%">
-
+![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png)
 
 More specifically, follow the instructions below.
-#### EUROCAT (1) 
+
+### EUROCAT (1) 
 If your data source is **EUROCAT** you don't need to set any parametres.
 
-#### PROMPT (3, 4 and 7)
-If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset` respectively.
+### PROMPT (3, 4 and 7)
+If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset`, respectively.
 
-- Rename: 
+#### Rename: 
 
-   -  **Prompt**: rename the file `01_prompt_NEW_DATASOURCE.R` using the name of your data source.  
+   -  **`01_prompt_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
 
-   -  **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+   -  **`02_itemset_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
-- Modify: 
+#### Modify: 
 
   - **`01_prompt_NEW_DATASOURCE.R`**
-
     - **`meaning_of_survey_pregnancy`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
-
+      Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A1.png)
-
     - **`meaning_of_survey_pregnancy_child`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
-
+      Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
     - **`meaning_of_visit_pregnancy`**  
-  Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
-
+      Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/C.png)
-
     - **`meaning_of_relationship_child`**  
-  Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
-
+      Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/D.png)
 
-
-
   - **`02_itemset_NEW_DATASOURCE.R`**
-
     - **`itemset_AVpair_pregnancy`**  
-  Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
-
+      Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
-
 
 ### ITEMSETS (2)
 
 If your data source is included in a list related to **itemsets**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
-- Rename: 
+#### Rename: 
 
-   -  **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+   - **`02_itemset_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
-- Modify: 
+#### Modify: 
 
   - **`02_itemset_NEW_DATASOURCE.R`**
 
     - **`meaning_of_survey_pregnancy`**  
-  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
-
+      Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
     - **`itemsetMED_AVpair_pregnancy`**  
-  Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
-
+      Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/B.png)
-
     - **`dictonary_of_itemset_PregnancyTest`**  
-  Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
+      Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
 
 <br>
-<br>
-
-
 
 ## 4. Run
 
 
 Once all parameters have been set, save all the related files. Then, from the `to_run.R` file, select all the lines and press **Run**.
 
-<br>
 <br>
 
 
