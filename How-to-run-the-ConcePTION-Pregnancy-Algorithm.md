@@ -162,7 +162,7 @@ If your data source is included in a list related to **prompt**, you need rename
 
 ### ITEMSETS (4)
 
-If your data source is included in a list related to **itemsets**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. Note that if you have already renamed and modified this script, you do not need to rename it again.
+If your data source is included in a list related to **itemsets**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
 - Rename: 
 
