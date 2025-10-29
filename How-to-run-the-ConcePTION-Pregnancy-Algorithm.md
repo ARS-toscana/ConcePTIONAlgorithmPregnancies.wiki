@@ -13,7 +13,6 @@ This guide provides step-by-step instructions on how to run the Pregnancy Algori
 5. [Review the results](#5-review-the-results)
 
 <br>
-<br>
 
 
 
@@ -97,15 +96,10 @@ These are all the possible streams/sources that can be "activated":
 The figure below shows the file you need to modify, according to the list where your data source is included.
 
 
-<br>
-<br>
 
 <p align="center">
   <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png" width="60%">
-</p>
 
-<br>
-<br>
 
 More specifically, follow the instructions below.
 #### EUROCAT (1) 
