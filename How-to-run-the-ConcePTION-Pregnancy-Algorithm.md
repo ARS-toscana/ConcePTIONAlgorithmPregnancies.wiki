@@ -143,8 +143,6 @@ If your data source is included in a list related to **prompt**, you need rename
 <br>
 
 
-If your datasource is included in the **datasource_with_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `02_itemset_datasource.R`:
-
 - **`itemset_AVpair_pregnancy`**  
   Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
 
