@@ -131,6 +131,17 @@ If your data source is included in a list related to **prompt**, you need rename
     - **`meaning_of_survey_pregnancy_child`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
 
+   - **`meaning_of_visit_pregnancy`**  
+  Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
+
+<br>
+
+
+<p align="center">
+  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/C.png" width="70%">
+</p>
+
+
     - **`meaning_of_relationship_child`**  
 
 
@@ -197,15 +208,6 @@ If your data source is included in a list related to **itemsets**, you need rena
 
 If your datasource is included in the **datasource_with_visit_occurrence_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
 
-- **`meaning_of_visit_pregnancy`**  
-  Add here the value of the `meaning_of_visit` variable (used in `VISIT_OCCURRENCE`), related to records of pregnancy.
-
-<br>
-
-
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/C.png" width="70%">
-</p>
 
 <br>
 <br>
