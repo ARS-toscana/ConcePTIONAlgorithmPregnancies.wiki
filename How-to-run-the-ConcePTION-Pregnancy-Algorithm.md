@@ -141,7 +141,7 @@ If your data source is included in a list related to **prompt**, you need rename
     - **`meaning_of_relationship_child`**  
   Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
 
-  ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/D.png)
+      ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/D.png)
 
 
 
