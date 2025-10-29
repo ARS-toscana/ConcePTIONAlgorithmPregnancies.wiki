@@ -136,7 +136,7 @@ If your data source is included in a list related to **prompt**, you need rename
 </p>
 
 <br>
-
+    - **`meaning_of_survey_pregnancy_child`**  
     - **`meaning_of_survey_pregnancy_child`**  
   Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **child**).
 
