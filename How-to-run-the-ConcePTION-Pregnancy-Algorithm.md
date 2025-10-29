@@ -150,18 +150,8 @@ If your data source is included in a list related to **prompt**, you need rename
     - **`itemset_AVpair_pregnancy`**  
   Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
 
+      ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
 
-<br>
-
-
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png" width="70%">
-</p>
-
-<br>
-
-
-<br>
 
 ### ITEMSETS (4)
 
@@ -187,40 +177,6 @@ If your data source is included in a list related to **itemsets**, you need rena
     - **`dictonary_of_itemset_PregnancyTest`**  
   Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
-
-<br>
-
-
-
-
-<br>
-<br>
-
-### C.
-
-If your datasource is included in the **datasource_with_visit_occurrence_prompt** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
-
-
-<br>
-<br>
-
-### D.
-
-If your datasource is included in the **datasource_with_person_rel_table** list in `00_parameters_pregnancy` fill in the following parameters in `01_prompt_datasource.R`:
-
-
-- **`meaning_of_relationship_child`**  
-  Add here the value of the `meaning_of_relationship` variable (used in `PERSON_RELATIONSHIP`), related to mother-child linkage.
-
-<br>
-
-
-
-<p align="center">
-  <img src="https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/D.png" width="70%">
-</p>
-<br>
-<br>
 
 
 
