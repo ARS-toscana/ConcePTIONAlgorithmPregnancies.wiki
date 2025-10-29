@@ -160,14 +160,26 @@ If your data source is included in a list related to **prompt**, you need rename
 <br>
 <br>
 
-### ITEMSEPT (4)
+### ITEMSETS (4)
 
-If your datasource is included in the **datasource_with_itemsets_stream_from_medical_obs** list in `00_parameters_pregnancy` fill in the following parameters in `02_itemset_datasource.R`:
+If your data source is included in a list related to **itemsets**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. Note that if you have already renamed and modified this script, you do not need to rename it again.
 
-- **`itemsetMED_AVpair_pregnancy`**  
+- Rename: 
+
+   -  **Itemsets**: rename the file `02_itemset_NEW_DATASOURCE.R` using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
+
+- Modify: 
+
+  - **`02_itemset_NEW_DATASOURCE.R`**
+
+    - **`meaning_of_survey_pregnancy`**  
+  Add here the value of the `survey_meaning` variable (used in `SURVEY_ID`), related to the type of pregnancy outcome (if the record is associated with the **mother**).
+
+    - **`itemsetMED_AVpair_pregnancy`**  
   Pairs (`mo_source_table`, `mo_source_column`) from `MEDICAL_OBSERVATION` corresponding to categorical variables associated with itemsets.
 
-- **`dictonary_of_itemset_PregnancyTest`**  
+    - **`dictonary_of_itemset_PregnancyTest`**  
   Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
 
