@@ -56,23 +56,20 @@ datasources_with_EUROCAT <- c("other_datasource_name")
 datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 ```
 
-<br>
-<br>
 These are all the possible streams/sources that can be "activated": 
-
-1. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
-2. **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
-3. **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
-4. **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt) 
-5. **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  
-6. **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset) 
-7. **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
-8. **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
-9. **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt) 
-10. **datasources_that_do_not_use_predictiction_on_red**: 
-11. **datasources_that_end_red_pregnancy**:
-12. **datasources_that_does_not_modify_PROMPT**:
-13. datasource_child_birth_month_imputed: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
+🟣1️⃣ **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+🔵2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
+🟢3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
+🟢4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt) 
+🟡5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  
+🟡6️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset) 
+🟢7️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
+🟢8️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
+🟢9️⃣ **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt) 
+🔴🔟 **datasources_that_do_not_use_predictiction_on_red**: 
+🔴1️⃣1️⃣ **datasources_that_end_red_pregnancy**:
+🟢1️⃣2️⃣ **datasources_that_does_not_modify_PROMPT**:
+🔴1️⃣3️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
 
 
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.
