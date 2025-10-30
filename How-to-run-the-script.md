@@ -72,12 +72,12 @@ These are all the possible streams/sources that can be "activated":
 - 1️⃣2️⃣ **datasources_that_does_not_modify_PROMPT**:
 - 1️⃣3️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) <br><br>
 
-
+<!--
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.<br><br>
 
 
 ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png) <br><br> <br><br>
-
+-->
 
 More specifically, follow the instructions below.<br><br> 
 
