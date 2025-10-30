@@ -6,11 +6,11 @@ This guide provides step-by-step instructions on how to run the Pregnancy Algori
 
 ## Quick Index (5 steps)
 
-a. [Download the latest release](#1-download-the-latest-release)  
-b. [Set the input directory](#2-set-the-input-directory)  
-c. [Configure the parameters](#3-configure-the-parameters)  
-d. [Run](#4-run)  
-e. [Review the results](#5-review-the-results)
+a. [Download the latest release](#a-download-the-latest-release)  
+b. [Set the input directory](#b-set-the-input-directory)  
+c. [Configure the parameters](#c-configure-the-parameters)  
+d. [Run](#d-run)  
+e. [Review the results](#e-review-the-results)
 
 <br>
 
