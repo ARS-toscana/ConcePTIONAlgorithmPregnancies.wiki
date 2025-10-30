@@ -5,7 +5,7 @@
 5. [[Structure of the script]]
 6. [[Actions in each step]]
 7. [[Parameters to be set]]
-8. [[How to run the ConcePTION Pregnancy Algorithm]]
+8. [[How to run the script]]
 9. [[Instructions to validate the pregnancy algorithm]]
 10. [[Instructions to create verification files for selected pregnancies]]
 11. [[Re‐use of the algorithm output to assess outcome of pregnancy]]
