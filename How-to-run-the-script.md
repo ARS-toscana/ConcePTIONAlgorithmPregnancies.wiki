@@ -78,8 +78,8 @@ The figure below shows the file you need to rename and modify, according to the 
 
 ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png) <br><br> <br><br>
 -->
-
-More specifically, follow the instructions below.<br><br> 
+<br>
+More specifically, follow the instructions below:<br><br>
 
 
 ### 📝 EUROCAT (1️⃣) 
