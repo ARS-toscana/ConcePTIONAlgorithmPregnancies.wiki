@@ -6,15 +6,15 @@ This guide provides step-by-step instructions on how to run the Pregnancy Algori
 
 ## Quick Index (5 steps)
 
-1. [Download the latest release](#1-download-the-latest-release)  
-2. [Set the input directory](#2-set-the-input-directory)  
-3. [Configure the parameters](#3-configure-the-parameters)  
-4. [Run](#4-run)  
-5. [Review the results](#5-review-the-results)
+a. [Download the latest release](#1-download-the-latest-release)  
+b. [Set the input directory](#2-set-the-input-directory)  
+c. [Configure the parameters](#3-configure-the-parameters)  
+d. [Run](#4-run)  
+e. [Review the results](#5-review-the-results)
 
 <br>
 
-## 1. Download the latest release
+## a. Download the latest release
 
 Download the latest release from the **Releases** section, as shown in the figure, and unzip it into any directory of your choice on your local machine.
 
@@ -22,7 +22,7 @@ Download the latest release from the **Releases** section, as shown in the figur
 
 <br>
 
-## 2. Set the input directory
+## b. Set the input directory
 
 To correctly set the input directory (the folder where the data extraction you want to run the Pregnancy Algorithm on is located), open the **`to_run`** file inside the folder you just downloaded and follow these steps:
 
@@ -42,7 +42,7 @@ If everything has worked correctly, the console will return the name of your dat
 
 <br>
 
-## 3. Configure the parameters
+## c. Configure the parameters
  
 In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the list associates to the streams/sources that you want ot "activate". To do this you have to modify the script as follows: 
 
@@ -174,7 +174,7 @@ If your data source is included in a list related to **conceptset**,
 
 ### XXX (8, 10, 11 and 13)
 
-## 4. Run
+## d. Run
 
 
 Once all parameters have been set, save all the related files. Then, from the `to_run.R` file, select all the lines and press **Run**.
@@ -183,7 +183,7 @@ Once all parameters have been set, save all the related files. Then, from the `t
 
 
 
-## 5. Review the results
+## e. Review the results
 
 If the algorithm has run correctly, you will find the file **`HTML_pregnancy_description.html`** inside the `g_describe_HTML` folder. Open the file and check the results to verify that all tables have been processed correctly.
 
