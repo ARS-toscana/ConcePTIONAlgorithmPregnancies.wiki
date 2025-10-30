@@ -57,47 +57,46 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 ```
 
 These are all the possible streams/sources that can be "activated": 
-- 1️⃣ **datasources_with_EUROCAT**: list of data sources with the EUROCAT table 🟣 
-- 2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 🔵
-- 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 🟢
-- 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)🟢
-- 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)🟡
-- 6️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)🟡
+- 1️⃣ **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+- 2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
+- 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
+- 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
+- 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
+- 6️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
 - 7️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
 - 8️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 - 9️⃣ **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt) 
-- 🔟 **datasources_that_do_not_use_predictiction_on_red**: 🔴
-- 1️⃣1️⃣ **datasources_that_end_red_pregnancy**: 🔴
+- 🔟 **datasources_that_do_not_use_predictiction_on_red**: 
+- 1️⃣1️⃣ **datasources_that_end_red_pregnancy**: 
 - 1️⃣2️⃣ **datasources_that_does_not_modify_PROMPT**:
-- 1️⃣3️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  🔴
+- 1️⃣3️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) <br><br>
 
 
-The figure below shows the file you need to rename and modify, according to the list where your data source is included.
+The figure below shows the file you need to rename and modify, according to the list where your data source is included.<br><br>
 
 
-![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png)
+![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png) <br><br> <br><br>
 
 
-More specifically, follow the instructions below.
+More specifically, follow the instructions below.<br><br> 
 
+
+### 📝 EUROCAT (1️⃣) 
 ---
-### 📝 EUROCAT (1️⃣)
----
+If your data source is **EUROCAT** you don't need to set any parametres. <br><br> <br><br>
 
-If your data source is **EUROCAT** you don't need to set any parametres.
 
----
 ### 📝 ITEMSET (2️⃣)
 ---
 
 If your data source is included in a list related to **itemset**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
-#### Rename: 
+##### Rename: 
 
    - **`02_itemset_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
-#### Modify: 
+##### Modify: 
 
   - **`02_itemset_NEW_DATASOURCE.R`**
 
@@ -113,15 +112,15 @@ If your data source is included in a list related to **itemset**, you need renam
 
     - **`dictonary_of_itemset_PregnancyTest`**  
 
-      Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
+      Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.<br><br> <br><br>
 
----
+
 ### 📝 PROMPT (3️⃣, 4️⃣, 7️⃣, 9️⃣ and 1️⃣2️⃣)
 ---
  
 If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset`, respectively.
 
-#### Rename: 
+##### Rename: 
 
    -  **`01_prompt_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
@@ -129,7 +128,7 @@ If your data source is included in a list related to **prompt**, you need rename
    -  **`02_itemset_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
   For example, if your data source name is **ARS**, rename the file to `02_itemset_ARS.R`.
 
-#### Modify: 
+##### Modify: 
 
   - **`01_prompt_NEW_DATASOURCE.R`**
 
@@ -161,15 +160,16 @@ If your data source is included in a list related to **prompt**, you need rename
  
       Pairs (`so_source_table`, `so_source_column`) from `SURVEY_OBSERVATION` corresponding to categorical variables associated with each itemset.
 
-      ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
+      ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png) <br><br> <br><br>
 
----
+
 ### 📝 CONCEPTSET (5️⃣ and 6️⃣)
 ---
 
 If your data source is included in a list related to **conceptset**, 
 
 ### XXX (8, 10, 11 and 13)
+--- <br><br> <br><br>
 
 ## d. Run
 
