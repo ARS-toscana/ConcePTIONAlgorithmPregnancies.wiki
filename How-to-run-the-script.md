@@ -44,7 +44,8 @@ If everything has worked correctly, the console will return the name of your dat
 
 ## c. Configure the parameters
  
-In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the list associates to the streams/sources that you want ot "activate". To do this you have to modify the script as follows: 
+In the script **00_parameters_pregnancy.R**, located in the folder **p_parameters_pregnancy**, the name of the data source must be added to the list associates to the streams/sources that you want ot "activate". 
+To do this you have to modify the script for each stream as follows: 
 
 ###### Example: adding "ARS" to the list of data sources that include the EUROCAT table
 ###### Before
@@ -165,8 +166,8 @@ If your data source is included in a list related to **prompt**, you need rename
 
 ### 📝 CONCEPTSET (5️⃣ and 6️⃣)
 ---
+If your data source is included in a list related to **conceptset**, you don't need to set any parametres: all the codes for the conceptset already set. <br><br> <br><br>
 
-If your data source is included in a list related to **conceptset**, 
 
 ### XXX (8, 10, 11 and 13)
 --- <br><br> <br><br>
