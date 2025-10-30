@@ -56,8 +56,9 @@ datasources_with_EUROCAT <- c("other_datasource_name")
 datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 ```
 
-
-These are all the possible streams/sources that can be "activated":
+<br>
+<br>
+These are all the possible streams/sources that can be "activated": 
 
 1. **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 2. **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
@@ -73,16 +74,24 @@ These are all the possible streams/sources that can be "activated":
 12. **datasources_that_does_not_modify_PROMPT**:
 13. datasource_child_birth_month_imputed: list of data sources where the month of child birth is imputed (only for data sources with person relationship table)  
 
+
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.
+
 
 ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/parameters.png)
 
+
 More specifically, follow the instructions below.
 
-### EUROCAT (1) 
+---
+### 📝 EUROCAT (1)
+---
+
 If your data source is **EUROCAT** you don't need to set any parametres.
 
-### ITEMSET (2)
+---
+### 📝 ITEMSET (2)
+---
 
 If your data source is included in a list related to **itemset**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
@@ -109,8 +118,10 @@ If your data source is included in a list related to **itemset**, you need renam
 
       Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
-
-### PROMPT (3, 4, 7, 9 and 12)
+---
+### 📝 PROMPT (3, 4, 7, 9 and 12)
+---
+ 
 If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset`, respectively.
 
 #### Rename: 
@@ -155,7 +166,10 @@ If your data source is included in a list related to **prompt**, you need rename
 
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png)
 
-### CONCEPTSET (5 and 6)
+---
+### 📝 CONCEPTSET (5 and 6)
+---
+
 If your data source is included in a list related to **conceptset**, 
 
 ### XXX (8, 10, 11 and 13)
