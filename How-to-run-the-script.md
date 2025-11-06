@@ -59,7 +59,8 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 
 These are all the possible streams/sources that can be "activated": 
 
-- 1️⃣ **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
+<img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 - 2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
 - 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
 - 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
@@ -81,9 +82,16 @@ The figure below shows the file you need to rename and modify, according to the 
 More specifically, follow the instructions below:<br><br>
 
 
-### 📝 EUROCAT (1️⃣) 
----
-If your data source is **EUROCAT** you don't need to set any parametres. <br><br> <br><br>
+<h3>
+  EUROCAT (<img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">)  
+</h3>
+
+<hr>
+
+If your data source is <b>EUROCAT</b> you don't need to set any parameters.
+
+
 
 
 ### 📝 ITEMSET (2️⃣)
