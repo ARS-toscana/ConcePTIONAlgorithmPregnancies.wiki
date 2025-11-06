@@ -167,8 +167,6 @@ If your data source is included in a list related to **prompt**, you need rename
 If your data source is included in a list related to **conceptset**, you don't need to set any parametres: all the codes for the conceptset are already set. <br><br> <br><br>
 
 
-### XXX (8, 10, 11 and 13)
---- <br><br> <br><br>
 
 ## d. Run
 
