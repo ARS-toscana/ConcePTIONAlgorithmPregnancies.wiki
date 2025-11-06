@@ -58,12 +58,13 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 ```
 
 These are all the possible streams/sources that can be "activated": 
+
 - 1️⃣ **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
 - 2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
 - 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
 - 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
 - 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
-- 6️⃣ **datasource_with_specific_procedures**: (conceptset)
+- 6️⃣ **datasource_with_specific_procedures**: List of data sources that include specific procedure codes other than those already considered (conceptset)
 - 7️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
 - 8️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
 - 9️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
