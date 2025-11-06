@@ -63,12 +63,12 @@ These are all the possible streams/sources that can be "activated":
 - 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
 - 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
 - 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
-- 6️⃣ **datasource_with_specific_procedures**:
+- 6️⃣ **datasource_with_specific_procedures**: (conceptset)
 - 7️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
 - 8️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
 - 9️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
 - 🔟 **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt)  
-- 1️⃣1️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) <br><br>
+- 1️⃣1️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) (prompt) <br><br>
 
 <!--
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.<br><br>
