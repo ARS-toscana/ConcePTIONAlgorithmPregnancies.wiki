@@ -64,7 +64,7 @@ These are all the possible streams/sources that can be "activated":
 - 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
 - 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
 - 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
-- 6️⃣ **datasource_with_specific_procedures**: List of data sources that include specific procedure codes other than those already considered (conceptset)
+- 6️⃣ **datasource_with_specific_procedures**: list of data sources that include specific procedure codes, other than those already considered (conceptset)
 - 7️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
 - 8️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
 - 9️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
@@ -165,7 +165,20 @@ If your data source is included in a list related to **prompt**, you need rename
 
 ### 📝 CONCEPTSET (5️⃣, 6️⃣ and 7️⃣)
 ---
-If your data source is included in a list related to **conceptset**, you don't need to set any parametres: all the codes for the conceptset are already set. <br><br> <br><br>
+If your data source is included in a list related to **conceptset**, a list of diagnostic and procedures codes are included by default. <br>
+-  If you don't want to add any specific code, and you have filled in only, you don't need to set any parametres: all the codes for the conceptset are already set. <br>
+-  If you want to add some specific procedures codes, and you have added you data source in the parameter **datasource_with_specific_procedures**, you have to rename and modify the scripts `03_conceptsets_NEW_DATASOURCE.R`, located in the folders `03_conceptsets`, as follow: <br><br> 
+##### Rename: 
+
+   -  **`03_conceptsets_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
+  For example, if your data source name is **ARS**, rename the file to `01_prompt_ARS.R`.
+
+##### Modify: 
+
+  - **`03_conceptsets_NEW_DATASOURCE.R`**
+
+    - **`meaning_of_survey_pregnancy`** 
+<br><br>
 
 
 
