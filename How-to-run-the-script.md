@@ -63,14 +63,12 @@ These are all the possible streams/sources that can be "activated":
 - 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
 - 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
 - 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
-- 6️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
-- 7️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
-- 8️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
-- 9️⃣ **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt) 
-- 🔟 **datasources_that_do_not_use_predictiction_on_red**: 
-- 1️⃣1️⃣ **datasources_that_end_red_pregnancy**: 
-- 1️⃣2️⃣ **datasources_that_does_not_modify_PROMPT**:
-- 1️⃣3️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) <br><br>
+- 6️⃣ **datasource_with_specific_procedures**:
+- 7️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
+- 8️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
+- 9️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
+- 🔟 **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt)  
+- 1️⃣1️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) <br><br>
 
 <!--
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.<br><br>
@@ -116,7 +114,7 @@ If your data source is included in a list related to **itemset**, you need renam
       Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.<br><br> <br><br>
 
 
-### 📝 PROMPT (3️⃣, 4️⃣, 7️⃣, 9️⃣ and 1️⃣2️⃣)
+### 📝 PROMPT (3️⃣, 4️⃣, 8️⃣, 9️⃣, 🔟 and 1️⃣1️⃣)
 ---
  
 If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset`, respectively.
@@ -164,7 +162,7 @@ If your data source is included in a list related to **prompt**, you need rename
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png) <br><br> <br><br>
 
 
-### 📝 CONCEPTSET (5️⃣ and 6️⃣)
+### 📝 CONCEPTSET (5️⃣, 6️⃣ and 7️⃣)
 ---
 If your data source is included in a list related to **conceptset**, you don't need to set any parametres: all the codes for the conceptset are already set. <br><br> <br><br>
 
