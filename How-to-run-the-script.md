@@ -60,13 +60,18 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 These are all the possible streams/sources that can be "activated": 
 
 <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
-       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  <br>
- <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasources_with_EUROCAT**: list of data sources with the EUROCAT table <br>
+
+<img src="https://github.com/user-attachments/assets/e4e07df5-7d0a-4dee-913f-dd460fbe3d34"
        width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  <br>
- <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
-       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt)  <br>
- <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
-       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)  <br>
+
+<img src="https://github.com/user-attachments/assets/db515fde-75b6-4eb9-99ba-f5fc97501078"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) <br>
+
+<img src="https://github.com/user-attachments/assets/1c18e806-7761-419c-ad0a-2f6fc2900e3c"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt) <br>
+
+
  <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
        width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  <br>
  <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
