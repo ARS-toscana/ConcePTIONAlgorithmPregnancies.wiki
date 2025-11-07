@@ -60,17 +60,28 @@ datasources_with_EUROCAT <- c("ARS", "other_datasource_name")
 These are all the possible streams/sources that can be "activated": 
 
 <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
-       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  
-- 2️⃣ **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets) 
-- 3️⃣ **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt) 
-- 4️⃣ **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)
-- 5️⃣ **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)
-- 6️⃣ **datasource_with_specific_procedures**: list of data sources that include specific procedure codes, other than those already considered (conceptset)
-- 7️⃣ **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)
-- 8️⃣ **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt) 
-- 9️⃣ **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)  
-- 🔟 **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt)  
-- 1️⃣1️⃣ **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) (prompt) <br><br>
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasources_with_EUROCAT**: list of data sources with the EUROCAT table  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_itemsets_stream_from_medical_obs**: list of data sources with **MEDICAL_OBSERVATIONS** records used to detect pregnancies (itemsets)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_prompt**: list of data sources with records in **SURVEY_ID** (prompt)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_visit_occurrence_prompt**: list of data sources with **VISIT_OCCURRENCE** records used for pregnancy detection (prompt)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_procedures**: list of data sources with **PROCEDURES** used to detect pregnancies (conceptset)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_with_specific_procedures**: list of data sources that include specific procedure codes, other than those already considered (conceptset)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_conceptsets**: list of data sources with **CONCEPTSETS** used to detect pregnancies (conceptset)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt)  <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)   <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt)   <br>
+ <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+       width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) (prompt) <br><br>
+
 
 <!--
 The figure below shows the file you need to rename and modify, according to the list where your data source is included.<br><br>
