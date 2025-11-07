@@ -94,7 +94,7 @@ More specifically, follow the instructions below:<br><br>
 
 
 <h3>
-  EUROCAT (<img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+  EUROCAT (<img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876" alt="uno"
        width="40" height="40" align="absmiddle" style="margin-right:6px;">)  
 </h3>
 
@@ -105,8 +105,13 @@ If your data source is <b>EUROCAT</b> you don't need to set any parameters.
 
 <br><br><br>
 
-### 📝 ITEMSET (2️⃣)
----
+<h3>
+  ITEMSET (<img src="https://github.com/user-attachments/assets/e4e07df5-7d0a-4dee-913f-dd460fbe3d34" alt="due"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">)  
+</h3>
+
+<hr>
+
 
 If your data source is included in a list related to **itemset**, you need rename and modify the script **`02_itemset_NEW_DATASOURCE.R`**, located in the folder `02_itemset`. 
 
