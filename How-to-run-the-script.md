@@ -95,7 +95,7 @@ More specifically, follow the instructions below:<br><br>
 
 <h3>
   EUROCAT (<img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876" alt="uno"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">)  
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">)  
 </h3>
 
 <hr>
@@ -142,17 +142,17 @@ If your data source is included in a list related to **itemset**, you need renam
 
 <h3>
   PROMPT (<img src="https://github.com/user-attachments/assets/db515fde-75b6-4eb9-99ba-f5fc97501078" alt="tre"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">, 
           <img src="https://github.com/user-attachments/assets/1c18e806-7761-419c-ad0a-2f6fc2900e3c" alt="quattro"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">, 
           <img src="https://github.com/user-attachments/assets/11e44e3a-3117-41cc-8b4c-e63e3bd9e894" alt="otto"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">, 
           <img src="https://github.com/user-attachments/assets/4a272ae2-dc0d-4dd4-af90-b0dd8a6556b4" alt="nove" 
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">, 
           <img src="https://github.com/user-attachments/assets/d4b5e6ab-8fbd-423a-a5c0-1cbf6a61dc6a" alt="dieci"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;"> and
+       width="30" height="30" align="absmiddle" style="margin-right:6px;"> and
           <img src="https://github.com/user-attachments/assets/c76eee08-6444-42a8-a202-006e1a064934" alt="undici"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;"> )
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">)
 </h3>
 
 <hr>
@@ -201,9 +201,19 @@ If your data source is included in a list related to **prompt**, you need rename
 
       ![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/A2.png) <br><br> <br><br>
 
+<br><br><br>
 
-### 📝 CONCEPTSET (5️⃣, 6️⃣ and 7️⃣)
----
+<h3>
+  CONCEPTSET (<img src="https://github.com/user-attachments/assets/3891e9a4-5136-4aec-b34a-74be801ca8a5" alt="cinque"
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">, 
+              <img src="https://github.com/user-attachments/assets/e18adb4c-1291-4155-92d8-bf28b55a195f" alt="sei"
+       width="30" height="30" align="absmiddle" style="margin-right:6px;"> and
+              <img src="https://github.com/user-attachments/assets/85934c22-ed5e-4aa7-8e1f-cad898f7754d" alt="sette"
+       width="30" height="30" align="absmiddle"  style="margin-right:6px;">)
+</h3>
+
+<hr>
+
 If your data source is included in a list related to **conceptset**, a list of diagnostic and procedures codes are included by default. <br>
 -  If you don't want to add any specific code, and you have filled in only, you don't need to set any parametres: all the codes for the conceptset are already set. <br>
 -  If you want to add some specific procedures codes, and you have added you data source in the parameter **datasource_with_specific_procedures**, you have to rename and modify the scripts `03_conceptsets_NEW_DATASOURCE.R`, located in the folders `03_conceptsets`, as follow: <br><br> 
