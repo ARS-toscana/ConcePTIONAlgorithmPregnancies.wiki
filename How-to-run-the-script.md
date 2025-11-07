@@ -77,9 +77,12 @@ These are all the possible streams/sources that can be "activated":
        width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_person_rel_table**: list of data sources with **PERSON_RELATIONSHIP** table used for pregnancy detection (prompt)  <br>
  <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
        width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_prompt_child**: list of data sources with prompt records related to the child (instead of the mother, only for data sources with prompt)   <br>
- <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+
+
+<img src="https://github.com/user-attachments/assets/d2156ce2-4ae5-4cb8-8d1f-02525f855e26"
        width="25" height="25" align="absmiddle" style="margin-right:6px;"> **datasource_with_related_id_corresponding_to_child**: list of data sources where, in **PERSON_RELATIONSHIP**, `person_id` is the mother and `related_id` corresponds to the child  (only for data sources with person relationship table)(prompt)   <br>
- <img src="https://github.com/user-attachments/assets/95776649-98f5-46a7-86dd-aa9b732ee876"
+
+<img src="https://github.com/user-attachments/assets/6f615561-a7ad-4fd0-8067-14463efb0c53"
        width="25" height="25" align="absmiddle" style="margin-right:6px;">  **datasource_child_birth_month_imputed**: list of data sources where the month of child birth is imputed (only for data sources with person relationship table) (prompt) <br><br>
 
 
