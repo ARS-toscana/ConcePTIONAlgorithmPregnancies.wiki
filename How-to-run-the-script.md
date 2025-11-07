@@ -138,9 +138,24 @@ If your data source is included in a list related to **itemset**, you need renam
 
       Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.<br><br> <br><br>
 
+<br><br><br>
 
-### 📝 PROMPT (3️⃣, 4️⃣, 8️⃣, 9️⃣, 🔟 and 1️⃣1️⃣)
----
+<h3>
+  PROMPT (<img src="https://github.com/user-attachments/assets/db515fde-75b6-4eb9-99ba-f5fc97501078" alt="tre"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+          <img src="https://github.com/user-attachments/assets/1c18e806-7761-419c-ad0a-2f6fc2900e3c" alt="quattro"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+          <img src="https://github.com/user-attachments/assets/11e44e3a-3117-41cc-8b4c-e63e3bd9e894" alt="otto"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+          <img src="https://github.com/user-attachments/assets/4a272ae2-dc0d-4dd4-af90-b0dd8a6556b4" alt="nove" 
+       width="40" height="40" align="absmiddle" style="margin-right:6px;">, 
+          <img src="https://github.com/user-attachments/assets/d4b5e6ab-8fbd-423a-a5c0-1cbf6a61dc6a" alt="dieci"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;"> and
+          <img src="https://github.com/user-attachments/assets/c76eee08-6444-42a8-a202-006e1a064934" alt="undici"
+       width="40" height="40" align="absmiddle" style="margin-right:6px;"> )
+</h3>
+
+<hr>
  
 If your data source is included in a list related to **prompt**, you need rename and modify the scripts **`01_prompt_NEW_DATASOURCE.R`** and **`02_itemset_NEW_DATASOURCE.R`**, located in the folders `01_prompt` and `02_itemset`, respectively.
 
