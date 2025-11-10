@@ -220,15 +220,15 @@ If your data source is included in a list related to **conceptset**, a list of d
 ##### Rename: 
 
    -  **`03_conceptsets_NEW_DATASOURCE.R`**: rename the file using the name of your data source.  
-  For example, if your data source name is **ARS**, rename the file to `03_conceptsets_ARS.R`.
+  For example, if your data source name is **ARS**, rename the file to **`03_conceptsets_ARS.R`**.
 
 ##### Modify: 
 
   - **`03_conceptsets_NEW_DATASOURCE.R`**
 Add in the 3-level-list **`concept_set_codes_pregnancy_datasource`** the following parameters, respectively:
-    - name of the procedures codes:
-    - data source name:
-    - coding system: <br>
+    - name of the procedures codes: the name corrisponding to your conceptset, better without *space*
+    - data source name: your data source name 
+    - coding system: the name of the codiying sistem inclueded in the table PROCEDURE, variable `procedure_code_vocabulary` <br>
   For example, if your data source name is **ARS**, your name of the procedures codes is **gestational_diabetes** and the codying system is **ITA_procedures_coding_system**, rename the 3-level-list as <br>
 `concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]`.
 
