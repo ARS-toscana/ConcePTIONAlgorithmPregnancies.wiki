@@ -226,11 +226,13 @@ If your data source is included in a list related to **conceptset**, a list of d
 ##### Modify: 
 
   - **`03_conceptsets_NEW_DATASOURCE.R`** adding in the 3-level-list **`concept_set_codes_pregnancy_datasource`** the following parameters, respectively:
-    - name of the procedures codes: the name corrisponding to your conceptset, better without *space*
+    - name of the procedures codes: the name of the conceptset you want to add, better without *space*
     - data source name: your data source name 
-    - coding system: the name of the codiying sistem inclueded in the table PROCEDURE, variable `procedure_code_vocabulary` <br>
-  For example, if your data source name is **ARS**, your name of the procedures codes is **gestational_diabetes** and the codying system is **ITA_procedures_coding_system**, rename the 3-level-list as <br>
-`concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]`.
+    - coding system: the name of the coding sistem included in the table PROCEDURES in the variable `procedure_code_vocabulary` <br>
+  For example, if your data source name is **ARS** and you want to add the procedure codes for **gestational_diabetes** in the codying system **ITA_procedures_coding_system**, rename the 3-level-list as <br>
+`concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]`.<br> Than add the codes at the end of the list, as follow:<br>
+`concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]<-c("90.60","91.2")`
+
 
 
 <br><br>
