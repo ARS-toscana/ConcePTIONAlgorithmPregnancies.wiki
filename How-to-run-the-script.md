@@ -136,7 +136,7 @@ If your data source is included in a list related to **itemset**, you need renam
 
     - **`dictonary_of_itemset_PregnancyTest`**  
 
-      Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.<br><br> <br><br>
+      Dictionary of the variable `PregnancyTest` that corresponds to a positive test result.
 
 <br><br><br>
 
