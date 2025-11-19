@@ -107,7 +107,7 @@ If your data source is <b>EUROCAT</b> you don't need to set any parameters.
 
 <h3>
   ITEMSET (<img src="https://github.com/user-attachments/assets/e4e07df5-7d0a-4dee-913f-dd460fbe3d34" alt="due"
-       width="40" height="40" align="absmiddle" style="margin-right:6px;">)  
+       width="30" height="30" align="absmiddle" style="margin-right:6px;">)  
 </h3>
 
 <hr>
