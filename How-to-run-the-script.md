@@ -229,7 +229,7 @@ If your data source is included in a list related to **conceptset**, a list of d
     - name of the procedures codes: the name of the conceptset you want to add, better without *space*
     - data source name: your data source name 
     - coding system: the name of the coding sistem included in the table PROCEDURES in the variable `procedure_code_vocabulary`<br>
-    - codes: the codes yuo want to assign to the name of the procedures
+    - codes: the codes you want to assign to the name of the procedures
  <br><br>
   For example, if your data source name is **ARS** and you want to add the procedure codes for **gestational_diabetes** in the codying system **ITA_procedures_coding_system**, rename the 3-level-list as <br>
 `concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]`.<br> Than add the codes at the end of the list, as follow:<br>
