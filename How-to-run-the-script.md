@@ -233,7 +233,7 @@ If your data source is included in a list related to **conceptset**, a list of d
 `concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]`.<br> Than add the codes at the end of the list, as follow:<br>
 `concept_set_codes_pregnancy_datasource[["gestational_diabetes"]][["ARS"]][["ITA_procedures_coding_system"]]<-c("90.60","91.2")`
 
-(https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/03_conceptsets.png)
+![C](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/blob/documentation/instruction_v3/03_conceptsets.png)
 
 
 <br><br>
