@@ -1,6 +1,6 @@
 # Create Dataset
 ## step_01_01_T2.1_create_prompt_datasets
-This script works on SURVEY_ID, VISIT_OCCURRENCE_ID and PERSON_RELATIONSHIPS and produce the following datasets: [SURVEY_ID_BR](), VISIT_OCUURENCE_PREG and itemsetdataset. [Here](https://drive.google.com/drive/u/0/folders/1gDZ1WLhwC0mLZ54H1tgwgTVMQMpts8uu) you can find the codebook of this intermediate datasets, if you have access
+This script works on SURVEY_ID, VISIT_OCCURRENCE_ID and PERSON_RELATIONSHIPS and produce the following datasets: [SURVEY_ID_BR](https://drive.google.com/drive/u/0/folders/1gDZ1WLhwC0mLZ54H1tgwgTVMQMpts8uu), VISIT_OCUURENCE_PREG and itemsetdataset.
 
 
 
