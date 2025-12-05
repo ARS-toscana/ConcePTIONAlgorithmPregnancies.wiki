@@ -1,17 +1,9 @@
 # Create Dataset
 ## step_01_01_T2.1_create_prompt_datasets
-This script reads SURVEY_ID, VISIT_OCCURRENCE_ID and PERSON_RELATIONSHIPS, filters only records related to pregnancy/child prompts, and produces the following two dataset: [SURVEY_ID_BR](https://docs.google.com/spreadsheets/d/1-B_9EGfZVye9RcPD6S-aDtpd6kPKDshe/edit?usp=drive_link&ouid=113139886233235557104&rtpof=true&sd=true), [VISIT_OCUURENCE_PREG](https://docs.google.com/spreadsheets/d/1ajo8mpawNOb0v2s-iutQKVA-Ux5KTHif/edit?usp=drive_link&ouid=113139886233235557104&rtpof=true&sd=true) and [itemsetdataset](https://docs.google.com/spreadsheets/d/10LzDLGPN6jDAKKsRyr5KHk0DmQL4xAQo/edit?usp=drive_link&ouid=113139886233235557104&rtpof=true&sd=true).
+This script reads SURVEY_ID, VISIT_OCCURRENCE_ID and PERSON_RELATIONSHIPS, filters only records related to pregnancy/child prompts, and produces the following two dataset: [SURVEY_ID_BR](https://docs.google.com/spreadsheets/d/1-B_9EGfZVye9RcPD6S-aDtpd6kPKDshe/edit?usp=drive_link&ouid=113139886233235557104&rtpof=true&sd=true), [VISIT_OCUURENCE_PREG](https://docs.google.com/spreadsheets/d/1ajo8mpawNOb0v2s-iutQKVA-Ux5KTHif/edit?usp=drive_link&ouid=113139886233235557104&rtpof=true&sd=true).
 <br>
 
-Tset unico 
 
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-<br>
- 
 ## step_01_02_T2.1_create_itemsets_datasets
 <br>
 
