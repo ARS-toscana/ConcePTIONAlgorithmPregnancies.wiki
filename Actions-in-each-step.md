@@ -1,5 +1,12 @@
 # Create Dataset
 ## step_01_01_T2.1_create_prompt_datasets
+This script works on SURVEY_ID VISIT_OCCURRENCE_ID PERSON_RELATIONSHIPS and produce the following dadasets: SURVEY_ID_BR, VISIT_OCUURENCE_PREG and itemsetdataset.
+
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 <br>
  
 ## step_01_02_T2.1_create_itemsets_datasets
