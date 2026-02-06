@@ -1,4 +1,4 @@
-The **statistical analysis plan** for the ConcePTION algorithm pregnancies is available at this [link](https://docs.google.com/document/d/1HzmoAOi9x9CSRZdg5qCwEHTQqMvJSthZ/edit#).
+The **statistical analysis plan** for the ConcePTION algorithm pregnancies is available at this [link](https://docs.google.com/document/d/1HzmoAOi9x9CSRZdg5qCwEHTQqMvJSthZ/edit#). The manuscript describing the algorithm is under review but a preprint is available [here](https://www.authorea.com/users/943555/articles/1313611-identifying-pregnancies-in-population-based-data-sources-development-and-application-of-the-conception-pregnancy-algorithm)
 
 ## Background
 ConcePTION aims to build an ecosystem that can use observational data sources to generate Real World Evidence (RWE) that may be used for clinical and regulatory decision making. Real world evidence is required to address the big information gap of medication safety in pregnancy. 
