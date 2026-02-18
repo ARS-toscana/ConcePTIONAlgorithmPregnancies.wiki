@@ -42,7 +42,7 @@ See in the table below the dictionary of such variables
 <tr>
 <td><code>pregnancy_start_date</code></td>
 <td>Start date of the pregnancy created by the algorithm. Used as anchor; all other dates are differences from this date.</td>
-<td><code>= 0</code> </td>
+<td>= 0 </td>
 <td>Only first record per pregnancy is non-missing</td>
 </tr>
 
@@ -117,10 +117,59 @@ UKN = unknown
 <td><code>comments</code></td>
 <td>Add comments on this pregnancy</td>
 <td>Free text</td>
+<td></td>
 
 <tr>
 <td colspan="4"><strong> 📖 ORIGIN RECORDS OF EACH PREGNANCY </strong></td>
 </tr>
+
+<tr>
+<td><code>record_date</code></td>
+<td>date of the record (displayed as difference from pregnancy_start_date)</td>
+<td></td>
+<td></td>
+
+<tr>
+<td><code>origin</code></td>
+<td>origin table of the record</td>
+<td></td>
+<td></td>
+
+<tr>
+<td><code>codvar</code></td>
+<td>code of the original record</td>
+<td></td>
+<td>only non missing if the record is from EVENTS or PROCEDURES</td>
+
+<tr>
+<td><code>codying_system</code></td>
+<td>coding system of the original record</td>
+<td></td>
+<td>only non missing if the record is from EVENTS or PROCEDURES</td>
+
+<tr>
+<td><code>conceptset</code></td>
+<td>conceptset of the original record</td>
+<td></td>
+<td></td>
+
+<tr>
+<td><code>source_column</code></td>
+<td>source column of the original record</td>
+<td></td>
+<td>only non missing if the record is from SURVEY_OBSERVATIONS or MEDICAL_OBSERVATIONS</td>
+
+<tr>
+<td><code>source_value</code></td>
+<td>source value of the original record</td>
+<td></td>
+<td>only non missing if the record is from SURVEY_OBSERVATIONS or MEDICAL_OBSERVATIONS</td>
+
+<tr>
+<td><code>itemset</code></td>
+<td>itemset of the original record</td>
+<td></td>
+<td>only non missing if the record is from SURVEY_OBSERVATIONS or MEDICAL_OBSERVATIONS</td>
 
 <br>
 
