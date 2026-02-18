@@ -18,30 +18,6 @@ See in the table below the dictionary of such variables
 
 ## Pregnancy validation data model <br>
 
-| Variable | Description | Dictionary / Allowed values | Notes |
-|---|---|---|---|
-| pregnancy_id | Identifier of the pregnancy. All rows belonging to the same pregnancy share the same identifier. | Number | Multiple rows per pregnancy |
-| **_VARIABLES CREATED BY THE ALGORITHM_** |
-| pregnancy_start_date | Start date of the pregnancy created by the algorithm. Used as anchor; all other dates are differences from this date. | 0 = pregnancy start | Only first record per pregnancy is non-missing |
-| pregnancy_end_date | End date of the pregnancy created by the algorithm (difference from pregnancy_start_date). | Numeric | Only first record per pregnancy is non-missing |
-| type_of_pregnancy_end | Type of pregnancy outcome created by the algorithm. | LB = live birth<br>SB = still birth<br>SA = spontaneous abortion<br>T = termination<br>ECT = ectopic<br>ONGOING = pregnancy ongoing at extraction<br>UKN = unknown | Only first record per pregnancy is non-missing |
-| **_JUDGEMENTS TO BE PROVIDED BY REVIEWER_** ||||
-| pregnancy_start_date_correct | Reviewer validation of pregnancy start date. | Y = correct<br>N = incorrect<br>UKN = cannot assess | Must be completed for first record only |
-| pregnancy_start_date_difference | Difference between algorithm and reviewer start date (if incorrect). | 1 = <5 days before<br>2 = 5–30 days before<br>3 = 30–90 days before<br>4 = >90 days before<br>5 = <5 days after<br>6 = 5–30 days after<br>7 = 30–90 days after<br>8 = >90 days after | Must be completed if start date incorrect |
-| pregnancy_end_date_correct | Reviewer validation of pregnancy end date. | Y = correct<br>N = incorrect<br>UKN = cannot assess | Must be completed for first record only |
-| pregnancy_end_date_difference | Difference between algorithm and reviewer end date (if incorrect). | 1 = <5 days before<br>2 = 5–30 days before<br>3 = 30–90 days before<br>4 = >90 days before<br>5 = <5 days after<br>6 = 5–30 days after<br>7 = 30–90 days after<br>8 = >90 days after | Must be completed if end date incorrect |
-| type_of_pregnancy_end_correct | Reviewer validation of pregnancy outcome type. | Y = correct<br>N = incorrect<br>UKN = cannot assess | Must be completed for first record only |
-| records_belong_to_multiple_pregnancies | Indicates whether records assigned to this pregnancy belong to multiple pregnancies. | Y = yes<br>N = no<br>UKN = not applicable | Must be completed for first record only |
-| comments | Reviewer comments. | Free text | Optional |
-| **_ORIGIN RECORDS OF EACH PREGNANCY_** ||||
-| record_date | Date of source record (difference from pregnancy_start_date). | Numeric | Multiple rows per pregnancy |
-| origin | Source table of the record. | Text | |
-| codvar | Original record code. | Text | Only
-
-
-
-## Pregnancy validation data model
-
 <table>
 <thead>
 <tr>
@@ -94,7 +70,7 @@ UKN = unknown
 </tr>
 
 <tr>
-<td colspan="4"><strong> 🕵️ REVIEWER VALIDATION VARIABLES</strong></td>
+<td colspan="4"><strong> 🕵️ JUDGEMENTS THAT YOU NEED TO PROVIDE </strong></td>
 </tr>
 
 <tr>
@@ -134,7 +110,12 @@ UKN = unknown
 
 <tr>
 <td><code>records_belong_to_multiple_pregnancies</code></td>
-<td>Indicates whether records belong to multiple pregnancies.</
+<td>Indicates whether records belong to multiple pregnancies.</td>
+
+<tr>
+<td colspan="4"><strong> 📖 ORIGIN RECORDS OF EACH PREGNANCY </strong></td>
+</tr>
+
 <br>
 
 Once you have completed the validation, 
