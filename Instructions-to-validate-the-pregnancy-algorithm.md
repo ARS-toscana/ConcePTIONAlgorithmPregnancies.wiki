@@ -1,9 +1,9 @@
 <!-- The instructions to verify the pregnancy algorithm on a stratified sample of the output are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#) -->
 
 Once the pregnancy script is over, you will find in `g_validation` a csv file named _sample_for_pregnancies_anonDATE_TIME.csv_<br>
-Open it in a spreadsheet and save the file in the same folder with name _sample_from_pregnancies_validated.csv_, in csv format <br>
-Please use the information of all the records of the same pregnancy to fill out the variables “Judgements that you need to provide”.
-The file has the data model displayed below: <br>
+Open it in a spreadsheet and save the file in the same folder with name _sample_from_pregnancies_validated.csv_, in csv format <br> The file has the data model displayed below.
+Please use the information of all the records of the same pregnancy to fill out the variables “Judgements that you need to provide”:
+<br>
 
 * pregnancy_start_date_correct
 * pregnancy_start_date_difference
@@ -15,7 +15,7 @@ The file has the data model displayed below: <br>
 <br>
 See in the table below the dictionary of such variables
 
-## Pregnancy validation data model <br>
+### Pregnancy validation data model <br>
 
 <table>
 <thead>
@@ -42,13 +42,13 @@ See in the table below the dictionary of such variables
 <tr>
 <td><code>pregnancy_start_date</code></td>
 <td>Start date of the pregnancy created by the algorithm. Used as anchor; all other dates are differences from this date.</td>
-<td><code>0</code> = pregnancy start</td>
+<td><code>= 0</code> </td>
 <td>Only first record per pregnancy is non-missing</td>
 </tr>
 
 <tr>
 <td><code>pregnancy_end_date</code></td>
-<td>End date of the pregnancy created by the algorithm (difference from pregnancy_start_date).</td>
+<td>End date of the pregnancy created by the algorithm (difference from pregnancy_start_date)</td>
 <td>Numeric</td>
 <td>Only first record per pregnancy is non-missing</td>
 </tr>
@@ -74,42 +74,49 @@ UKN = unknown
 
 <tr>
 <td><code>pregnancy_start_date_correct</code></td>
-<td>Reviewer validation of pregnancy start date.</td>
+<td>To be compiled by you</td>
 <td>Y = correct<br>N = incorrect<br>UKN = cannot assess</td>
-<td>First record only</td>
+<td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>pregnancy_start_date_difference</code></td>
-<td>Difference between algorithm and reviewer start date (if incorrect).</td>
+<td>To be compiled by you, if previous == N</td>
 <td>1 = &lt;5 days before<br>2 = 5–30 days before<br>3 = 30–90 days before<br>4 = &gt;90 days before<br>5 = &lt;5 days after<br>6 = 5–30 days after<br>7 = 30–90 days after<br>8 = &gt;90 days after</td>
-<td>Required if incorrect</td>
+<td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>pregnancy_end_date_correct</code></td>
-<td>Reviewer validation of pregnancy end date.</td>
+<td>To be compiled by you, if previous == N</td>
 <td>Y = correct<br>N = incorrect<br>UKN = cannot assess</td>
-<td>First record only</td>
+<td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>pregnancy_end_date_difference</code></td>
 <td>Difference between algorithm and reviewer end date (if incorrect).</td>
-<td>Same scale as start date difference</td>
-<td>Required if incorrect</td>
+<td>1 = &lt;5 days before<br>2 = 5–30 days before<br>3 = 30–90 days before<br>4 = &gt;90 days before<br>5 = &lt;5 days after<br>6 = 5–30 days after<br>7 = 30–90 days after<br>8 = &gt;90 days after</td>
+<td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>type_of_pregnancy_end_correct</code></td>
-<td>Reviewer validation of pregnancy outcome type.</td>
-<td>Y = correct<br>N = incorrect<br>UKN = cannot assess</td>
-<td>First record only</td>
+<td> </td>
+<td>Y = yes it is correct <br>N = no I would have classified it differently<br>UKN = I cannot assess whether it is correct + insufficient data to assign type of pregnancy end</td>
+<td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>records_belong_to_multiple_pregnancies</code></td>
-<td>Indicates whether records belong to multiple pregnancies.</td>
+<td>Mark ‘Y’ if the records listed as belonging to this pregnancy in fact identify more than one pregnancy </td>
+<td>Y = yes<br>N = no<br>UKN = not applicable</td>
+<td>Only the first record of each pregnancy must be filled out</td>
+
+<tr>
+<td><code>comments</code></td>
+<td>Add comments on this pregnancy</td>
+<td>Free text</td>
 
 <tr>
 <td colspan="4"><strong> 📖 ORIGIN RECORDS OF EACH PREGNANCY </strong></td>
