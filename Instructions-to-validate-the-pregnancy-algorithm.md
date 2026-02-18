@@ -118,7 +118,3 @@ UKN = unknown
 
 <br>
 
-Once you have completed the validation, 
-1.	Run the script “post_validation_script.R”  that you find in g_validation, this will generate a file named “sample_validated_DAPNAME.R”
-2.	If possible, send it to giorgio.limoncella@ars.toscana.it
-
