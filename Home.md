@@ -13,7 +13,7 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
     2. [01_prompt_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/01_prompt_NEW_DATASOURCE.R)
     3. [02_itemset_NEW_DATASOURCE.R](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/02_itemset_NEW_DATASOURCE.R)
 8. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-the-script)
-9. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm)
+<!-- 9. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm) -->
 <!-- 10. [Instructions to create verification files for selected pregnancies](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Create-verification-files-for-selected-pregnancies) -->
-<!-- 11. [Re‐use of the algorithm output to assess outcome of pregnancy](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Re%E2%80%90use-of-the-algorithm-output-to-assess-outcome-of-pregnancy) -->
+11. [Re‐use of the algorithm output to assess outcome of pregnancy](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Re%E2%80%90use-of-the-algorithm-output-to-assess-outcome-of-pregnancy)
 12. [Output Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Output-Parameters)
