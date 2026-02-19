@@ -1,7 +1,7 @@
 <!-- The instructions to verify the pregnancy algorithm on a stratified sample of the output are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#) -->
 
 Once the pregnancy script is over, you will find in `g_verification` a csv file named _sample_for_pregnancies_anonDATE_TIME.csv_<br>
-Open it in a spreadsheet and save the file in the same folder with name _sample_from_pregnancies_validated.csv_, in csv format <br> The file has the data model displayed below.
+Open it in a spreadsheet and save the file in the same folder with name _sample_from_pregnancies_verification.csv_, in csv format <br> The file has the data model displayed below.
 Please use the information of all the records of the same pregnancy to fill out the variables “Judgements that you need to provide”:
 <br>
 
@@ -29,10 +29,45 @@ See in the table below the dictionary of such variables
 <tbody>
 
 <tr>
-<td><code>pregnancy_id</code></td>
+<td><code>preg_id</code></td>
 <td>Identifier of the pregnancy. All rows belonging to the same pregnancy share the same identifier.</td>
 <td>Number</td>
 <td>Multiple rows per pregnancy</td>
+</tr>
+
+<tr>
+<td><code>person_id</code></td>
+<td>Identifier of the person. All rows belonging to the same person share the same identifier.</td>
+<td>Character</td>
+<td>Multiple rows per person</td>
+</tr>
+
+<tr>
+<td><code>survey_id</code></td>
+<td>Identifier of the survey</td>
+<td>Character</td>
+<td></td>
+</tr>
+
+<tr>
+<td><code>visit_occurence_id</code></td>
+<td>Identifier of the visit</td>
+<td>Character</td>
+<td></td>
+</tr>
+
+<tr>
+<td><code>child_id</code></td>
+<td>Identifier of child</td>
+<td>Character</td>
+<td></td>
+</tr>
+
+<tr>
+<td><code>n</code></td>
+<td></td>
+<td>Numeric</td>
+<td></td>
 </tr>
 
 <tr>
