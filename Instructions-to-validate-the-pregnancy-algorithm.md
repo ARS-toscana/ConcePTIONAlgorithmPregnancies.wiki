@@ -31,7 +31,7 @@ See in the table below the dictionary of such variables
 <tr>
 <td><code>preg_id</code></td>
 <td>Identifier of the pregnancy. All rows belonging to the same pregnancy share the same identifier.</td>
-<td>Number</td>
+<td>Character</td>
 <td>Multiple rows per pregnancy</td>
 </tr>
 
