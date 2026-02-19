@@ -1,6 +1,6 @@
 <!-- The instructions to verify the pregnancy algorithm on a stratified sample of the output are available at this [link](https://docs.google.com/document/d/1lBT_8wwEWTrsQXnoWXEL5fCeuhHupEqc5q7NTf4Ue54/edit#) -->
 
-Once the pregnancy script is over, you will find in `g_validation` a csv file named _sample_for_pregnancies_anonDATE_TIME.csv_<br>
+Once the pregnancy script is over, you will find in `g_verification` a csv file named _sample_for_pregnancies_anonDATE_TIME.csv_<br>
 Open it in a spreadsheet and save the file in the same folder with name _sample_from_pregnancies_validated.csv_, in csv format <br> The file has the data model displayed below.
 Please use the information of all the records of the same pregnancy to fill out the variables “Judgements that you need to provide”:
 <br>
