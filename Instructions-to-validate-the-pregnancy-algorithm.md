@@ -215,7 +215,7 @@ UKN = unknown
 <tr>
 <td><code>from_algorithm</code></td>
 <td></td>
-<td>binary</td>
+<td>Binary</td>
 <td></td>
 
 <tr>
