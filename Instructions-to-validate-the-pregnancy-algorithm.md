@@ -15,7 +15,7 @@ Please use the information of all the records of the same pregnancy to fill out 
 <br>
 See in the table below the dictionary of such variables
 
-### Pregnancy validation data model <br>
+### Pregnancy verification data model <br>
 
 <table>
 <thead>
