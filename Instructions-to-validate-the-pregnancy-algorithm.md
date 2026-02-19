@@ -92,13 +92,14 @@ See in the table below the dictionary of such variables
 <td><code>type_of_pregnancy_end</code></td>
 <td>Type of pregnancy outcome created by the algorithm.</td>
 <td>
-LB = live birth<br>
-SB = still birth<br>
-SA = spontaneous abortion<br>
-T = termination<br>
-ECT = ectopic<br>
-ONGOING = ongoing pregnancy<br>
-UKN = unknown
+LB = livebirth <br>
+SB = stillbirth <br>
+SA = spontaneous abortion <br>
+T = termination <br>
+ECT-MOL = ectopic or molar pregnancy <br>
+UKN = unknown <br>
+UNF = other non-live birth <br>
+ONGOING = pregnancy was ongoing at the time of CDM instance creation <br>
 </td>
 <td>Only first record per pregnancy is non-missing</td>
 </tr>
