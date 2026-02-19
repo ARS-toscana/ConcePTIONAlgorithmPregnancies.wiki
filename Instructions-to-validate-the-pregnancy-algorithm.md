@@ -165,6 +165,12 @@ UKN = unknown
 <td></td>
 
 <tr>
+<td><code>meaning</code></td>
+<td>meaning of the record</td>
+<td></td>
+<td>
+
+<tr>
 <td><code>origin</code></td>
 <td>origin table of the record</td>
 <td></td>
@@ -205,6 +211,24 @@ UKN = unknown
 <td>itemset of the original record</td>
 <td></td>
 <td>only non missing if the record is from SURVEY_OBSERVATIONS or MEDICAL_OBSERVATIONS</td>
+
+<tr>
+<td><code>from_algorithm</code></td>
+<td></td>
+<td>binary</td>
+<td></td>
+
+<tr>
+<td><code>link</code></td>
+<td></td>
+<td>Numeric</td>
+<td></td>
+
+<tr>
+<td><code>sample</code></td>
+<td></td>
+<td>Character</td>
+<td></td>
 
 <br>
 
