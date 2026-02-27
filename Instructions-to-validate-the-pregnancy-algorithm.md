@@ -111,7 +111,7 @@ ONGOING = pregnancy was ongoing at the time of CDM instance creation <br>
 <tr>
 <td><code>pregnancy_start_date_correct</code></td>
 <td>To be compiled by you</td>
-<td>Y = correct<br>N = incorrect<br>UKN = cannot assess</td>
+<td>Y = correct<br>N = incorrect<br>UNK = cannot assess</td>
 <td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
