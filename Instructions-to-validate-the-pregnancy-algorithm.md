@@ -97,7 +97,7 @@ SB = stillbirth <br>
 SA = spontaneous abortion <br>
 T = termination <br>
 ECT-MOL = ectopic or molar pregnancy <br>
-UKN = unknown <br>
+UNK = unknown <br>
 UNF = other non-live birth <br>
 ONGOING = pregnancy was ongoing at the time of CDM instance creation <br>
 </td>
@@ -125,7 +125,7 @@ ONGOING = pregnancy was ongoing at the time of CDM instance creation <br>
 <tr>
 <td><code>pregnancy_end_date_correct</code></td>
 <td>To be compiled by you, if previous == N</td>
-<td>Y = correct<br>N = incorrect<br>UKN = cannot assess</td>
+<td>Y = correct<br>N = incorrect<br>UNK= cannot assess</td>
 <td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
@@ -139,14 +139,14 @@ ONGOING = pregnancy was ongoing at the time of CDM instance creation <br>
 <tr>
 <td><code>type_of_pregnancy_end_correct</code></td>
 <td> </td>
-<td>Y = yes it is correct <br>N = no I would have classified it differently<br>UKN = I cannot assess whether it is correct + insufficient data to assign type of pregnancy end</td>
+<td>Y = yes it is correct <br>N = no I would have classified it differently<br>UNK = I cannot assess whether it is correct + insufficient data to assign type of pregnancy end</td>
 <td>Only the first record of each pregnancy must be filled out</td>
 </tr>
 
 <tr>
 <td><code>records_belong_to_multiple_pregnancies</code></td>
 <td>Mark ‘Y’ if the records listed as belonging to this pregnancy in fact identify more than one pregnancy </td>
-<td>Y = yes<br>N = no<br>UKN = not applicable</td>
+<td>Y = yes<br>N = no<br>UNK = not applicable</td>
 <td>Only the first record of each pregnancy must be filled out</td>
 
 <tr>
