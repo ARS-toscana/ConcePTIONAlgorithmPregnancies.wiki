@@ -8,4 +8,3 @@ Within each person the records are sorted first per 'order_quality' (different h
 
 Once all records have been either reconciled or moved to the pregnancy group two, the procedure starts again on the second group, and so on iteratively until all records have been reconciled. 
 
-# Continue... 
