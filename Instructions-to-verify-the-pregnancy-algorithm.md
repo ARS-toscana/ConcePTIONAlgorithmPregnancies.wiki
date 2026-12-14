@@ -13,7 +13,10 @@ Please use the information of all the records of the same pregnancy to fill out 
 * records_belong_to_multiple_pregnancies
 * comments
 <br>
-See in the table below the dictionary of such variables
+See in the table below the dictionary of such variables.
+<br>
+<br>
+Once you have provided the judgements, if there are any points you would like to discuss, please contact Taylor at brown@vac4eu.org so that she can add them to the agenda for the Pregnancy Algorithm Task Force meetings, which take place every two weeks on Monday at 3 pm.
 
 ### Pregnancy verification data model <br>
 
