@@ -10,7 +10,7 @@ Welcome to the ConcePTIONAlgorithmPregnancies wiki!
 <!-- 6. [Actions in each step](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Actions-in-each-step)-->
 6. [Parameters to be set, including codelists and itemsets](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Parameters-to-be-set) 
 7. [How to run this script](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/How-to-run-the-script)
-8. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-validate-the-pregnancy-algorithm)
+8. [Instructions to verify the pregnancy algorithm](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Instructions-to-verify-the-pregnancy-algorithm)
 <!-- 10. [Instructions to create verification files for selected pregnancies](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Create-verification-files-for-selected-pregnancies) -->
 9. [Re‐use of the algorithm output to assess outcome of pregnancy](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Re%E2%80%90use-of-the-algorithm-output-to-assess-outcome-of-pregnancy)
 10. [Output Parameters](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki/Output-Parameters)
