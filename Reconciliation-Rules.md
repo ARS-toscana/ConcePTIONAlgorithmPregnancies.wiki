@@ -26,42 +26,54 @@ Each rule applies to a specific combination of colours (colour of R1 $\rightarro
 Moreover, the order in which the rules appear in the script doesn't matter, as a single rule is enough: if at least one condition is met, the next record is moved to the second pregnancy group. 
 ### Rule 1 - Record dates too far apart
 Records concerned: All
+
 R2 is moved to `new_group` if the record dates of the two records differ by more than 280 days
-R2 is moved to `new_group` if:  ==(ci piace più in formula o scritto a lettere?) ==$$| R2\_RecordDate - R1\_RecordDate | > 280 \, days$$
+R2 is moved to `new_group` if:  ==(ci piace più in formula o scritto a lettere?) ==
+$$| R2\_RecordDate - R1\_RecordDate | > 280 \, days$$
+
 ### Rule 2 - Non-overlapping intervals
 Records concerned: All
+
 R2 is moved to `new_group` if the start of R1 is after the end of R2, or the end of R1 is before the start of R2.
 
 ### Rule 3 - Green $\rightarrow$ Yellow
 Records concerned: R1 Green, R2 Yellow, and R2 end type is Liveborn (LB) 
+
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
 ### Rule 4 - Green $\rightarrow$ Yellow
 Records concerned: R1 Green, R2 Yellow, and R2 end type is Stillborn (SB)
+
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
 ### Rule 5 - Green $\rightarrow$ Yellow
 Records concerned: R1 Green, R2 Yellow, and R2 end type is Termination (T), Ectopic Pregnancy (ECT), Unfavorable (UNF) or Spontaneous Abortion (SA)
+
 R2 is moved to `new_group` if its end date is more than 56 days after the end of R1
 
 ### Rule 6 - Green $\rightarrow$ Blue
 Records concerned: R1 Green, R2 blue
+
 R2 is moved to `new_group` if its record date is earlier than the start of R1 - `maxgap`
 
 ### Rule 7 - Green $\rightarrow$ Red
 Records concerned: R1 Green, R2 red
+
 R2 is moved to `new_group` if its record date is after the end date of R1 + `maxgap` **OR** if it is earlier than the start of R1 - `maxgap`
 
 ### Rule 8 - Yellow $\rightarrow$ Yellow
 Records concerned: R1 and R2 Yellow, R2 end type is LB
+
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
 ### Rule 9 - Yellow $\rightarrow$ Yellow
 Records concerned: R1 and R2 Yellow, R2 end type SB
+
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
 ### Rule 10 - Yellow $\rightarrow$ Yellow
 Records concerned: R1 and R2 Yellow, R2 end type T, ECT, UNF or SA
+
 R2 is moved to `new_group` if its end date is more than 56 days after the end of R1
 
 ### Rule 11 - Yellow $\rightarrow$ Blue
@@ -69,28 +81,36 @@ Records concerned: R1 Yellow, R2 blue, depends on R1 end type
 
 - **11a:**
   Records concerned: R1 end type either LB or SB
+
   R2 is moved to `new_group` if its start date is more than 310 days before the end of R1
 - **11b:**
   Records concerned: R1 end type T, ECT, UNF or SA
+
   R2 is moved to `new_group` if its start date is more than 154 days before the end of R1 **AND** its record date is later than the end of R1 - `gapallowed`
 
 ### Rule 12 - Yellow $\rightarrow$ Red
 Records concerned: R1 Yellow, R2 Red
+
 R2 is moved to `new_group` if its record date is later than the end date of R1 + `maxgap` **OR**, when R1 end type is T, ECT, UNF or SA, if it is earlier than R1 end date - 154 days
+
 ### Rule 13 - Blue $\rightarrow$ Blue
 Records concerned: R1 and R2 Blue
+
 R2 is moved to `new_group` if its record date is earlier than the start date of R1 - `maxgap` **OR** if R1 record date + `gapallowed` is earlier than the start of R2
 
 ### Rule 14 - Blue or Red involved with a Blue or Red
 
 - **14a - Blue $\rightarrow$ Red**
   Records concerned: R1 Blue, R2 Red
+
   R2 is moved to `new_group` if its record date is earlier than the start of R1 - `maxgap` **OR** later than R1 record date + `gapallowed`
 - **14b - Red $\rightarrow$ Blue**
   Records concerned: R1 Red, R2 Blue
+
   R2 is moved to `new_group` if its record date is earlier than the start of R1 - `maxgap` **OR** later than R1 record date + `gapallowed`
 - **14c - Red $\rightarrow$ Red**
   Records concerned: R1 and R2 Red
+
   R2 is moved to `new_group` if the record dates differ by more than `gapallowed`
 
 *Note:* for rules 6, 7, 12, 13 and 14, `maxgap_specific_meanings` replaces `maxgap` if the `meaning` of R2 is in the data-source-specific list. 
