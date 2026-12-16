@@ -37,12 +37,12 @@ Records concerned: All
 R2 is moved to `new_group` if the start of R1 is after the end of R2, or the end of R1 is before the start of R2.
 
 ### Rule 3 - Green $\rightarrow$ Yellow
-Records concerned: R1 Green, R2 Yellow, and R2 end type is Liveborn (LB) 
+Records concerned: R1 Green, R2 Yellow, and R2 end type is Livebirth (LB) 
 
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
 ### Rule 4 - Green $\rightarrow$ Yellow
-Records concerned: R1 Green, R2 Yellow, and R2 end type is Stillborn (SB)
+Records concerned: R1 Green, R2 Yellow, and R2 end type is Stillbirth (SB)
 
 R2 is moved to `new_group` if its end date is more than 168 days after the end of R1
 
