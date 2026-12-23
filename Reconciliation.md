@@ -131,7 +131,7 @@ Operations common to all pairs:
 - The description of R2 is added to R1's.
 - If R1 and R2 have different known types of end (other than UNK), the label `TypeDiff:XY_` is added ,where X and Y are the initials of colours of R1 and R2. The type of R1 doesn't change (only exception being Green -> Green).
 
-### Green -> Green
+### Green $\rightarrow$ Green
 Records concerned: R1 and R2 Green
 
 If R2 is LB and R1 is not, R1's type of end becomes LB. The dates don't change. The labels describe the differences:
@@ -140,5 +140,5 @@ If R2 is LB and R1 is not, R1's type of end becomes LB. The dates don't change. 
 
 Note: in the sources 'VID' and 'RDRU_FUSABIO', the labels are preceded by the origin of the two records.
 
-### Green -> Yellow and Yellow -> Yellow
+### Green $\rightarrow$ Yellow and Yellow $\rightarrow$ Yellow
 
