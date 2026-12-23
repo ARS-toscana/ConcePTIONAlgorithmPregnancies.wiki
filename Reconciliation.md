@@ -112,7 +112,7 @@ R2 is moved to `new_group` if its record date is earlier than the start date of 
 
   R2 is moved to `new_group` if the record dates differ by more than `gapallowed`
 
-*Note:* for rules 6, 7, 12, 13 and 14, `maxgap_specific_meanings` replaces `maxgap`, on conditions concerning the end date, if the `meaning` of R2 is in the data-source-specific list. 
+*Note:* if the `meaning` of R2 is in the data-source-specific list, `maxgap_specific_meanings` replaces `maxgap` in the condition on the start of R1 (rules 6, 13 and 14), and in the condition on the end of R1 (rules 7 and 12). In rule 7, the condition on the start always uses `maxgap`.
 
 ## Reconciliation phase
 If R2 is not moved to `new_group`, it remains in the pregnancy of R1. The record of R1 is not replaced by R2, but the algorithm decides what R1 takes from R2. Most of the time R1 keeps its dates and end type, and only a label is added to `algorithm_for_reconciliation`. In a few cases, R1 takes from R2 its start date (when R2 has an observed start) or the type of end LB. R1's colour never changes, even when its start date is updated. 
@@ -135,10 +135,51 @@ Operations common to all pairs:
 Records concerned: R1 and R2 Green
 
 If R2 is LB and R1 is not, R1's type of end becomes LB. The dates don't change. The labels describe the differences:
-- `GG:concordant`: if start and end are the same;
+- `GG:concordant_`: if start and end are the same;
 - otherwise one label for start (`GG:SlightlyDiscordantStart_` or `GG:DiscordantStart_`) and one for the end (`GG:SlightlyDiscordantEnd_` or `GG:DiscordantEnd_`)
 
 Note: in the sources 'VID' and 'RDRU_FUSABIO', the labels are preceded by the origin of the two records.
 
 ### Green $\rightarrow$ Yellow and Yellow $\rightarrow$ Yellow
+Records concerned: R1 Green or Yellow, R2 Yellow
 
+R1 does not change, and only the end dates are compared. R1 gets a label `GY:` (or `YY:`) followed by `concordant_`, `SlightlyDiscordantEnd_` or `DiscordantEnd_`.
+
+### Yellow $\rightarrow$ Green
+Records concerned: R1 Yellow, R2 Green. Only for 'VID' and 'RDRU_FUSABIO' sources, as they sort by origin first.  
+
+If the start dates differ, R1 takes the start date of R2, which is then considered observed. It also gets the label `YG:StartUpdated_`. 
+
+### Green $\rightarrow$ Blue
+Records concerned: R1 Green, R2 Blue
+
+If the start dates are the same the label becomes `GB:concordant_`. If they differ, R1 takes the start date of R2 (`GB:StartUpdated_`), unless the data source is in the `this_datasource_does_not_modify_PROMPT` list: then R1 keeps its start date and receives `GB:StartNotUpdated_`. R1's end date never changes.
+
+### Yellow $\rightarrow$ Blue
+Records concerned: R1 Yellow, R2 Blue
+
+R1 takes the start date of R2, which is then considered observed (`YB:StartUpdated_`;`YB:concordant_` if the dates were already the same). The comparison doesn't stop. In 'SNDS' only the first blue record can update R1.
+
+### Blue $\rightarrow$ Blue
+Records concerned: R1 and R2 Blue
+
+If the start dates are the same, label becomes `BB:concordant_`, and the comparison stops. Otherwise R1 takes the start date of R2 (`BB:StartUpdated_`). As R1 is compared with all the Blue records, its final start date is that of the last Blue record compared that wasn't concordant. 
+
+### Red $\rightarrow$ Blue
+Records concerned: R1 Red, R2 Blue
+
+R1 takes the start date of R2, which is then considered observed (`RB:StartUpdated_`).
+
+### Green, Yellow or Blue $\rightarrow$ Red
+Records concerned: R1 Green, Yellow or Blue, R2 Red
+
+R1 does not change. If the record date of R2 is between the start and the end of R1, the label becomes `GR:NoInconsistency_` (`YR:` or `BR:` for the other two colours), and the comparison stops. Otherwise, the label is `...Inconsistency_`.
+
+### Source-specific rules
+
+- **DANREG**: when R1 and R2 are both Green, and both have `meaning`==`gestational_age_for_nonbirth_pregnancy_end`, R1 takes start, end and `visit_occurrence_id` from R2 (`GG:DatesUpdated_`). In the Green $\rightarrow$ Yellow comparison, for an R1 with that meaning: if the two records have the same visit, R1 takes the type of end of R2 (`GY:typeUpdated_`); if R1 is UNF, it takes the type of R2 (`GY:typeUpdated_`); if R2 is LB or SB, R1 also takes the end date of R2 (`GY:DiscordantTypeUpdated_`). 
+
+- **ValPadana_LHU_IT**: if R2 has `order_quality` = 14.5 (records whose start comes from the items `GESTAGE_FROM_LMP_WEEKS`), the start of R1 becomes the end of R1 minus the gestational age of R2 (`PR:OnlyStartUpdated_`). TO CHECK!!
+ 
+### Groups not implying pregnancy
+After all groups have been reconciled, those in which all records have `meaning_start_date` in `meaning_start_not_implying_pregnancy` are flagged as MNIP, and excluded from the main output. 
